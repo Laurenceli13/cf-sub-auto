@@ -1,45 +1,124 @@
 {
   "outbounds": [
     {
-      "tag": "🇩🇪DE_17|4.3MB/s",
-      "server": "172.67.74.177",
-      "server_port": 2083,
+      "tag": "🇸🇬[www.v2nodes.com] vless-SG",
+      "server": "172.64.154.113",
+      "server_port": 8443,
       "type": "vless",
-      "uuid": "bba95b1f-f48c-454b-897b-a6c6bc307df1",
+      "uuid": "53bbdad4-2f4e-45db-8df4-fa491a6a7227",
       "flow": "",
       "transport": {
         "type": "ws",
-        "path": "/fp=chrome",
+        "path": "/proxyip=ProxyIP.JP.CMLiussss.netfp=chrome",
         "headers": {
-          "Host": "edge.yzkvm.top"
+          "Host": "freeceshi6.frii.site"
         }
       },
       "tls": {
         "enabled": true,
-        "server_name": "edge.yzkvm.top"
+        "server_name": "freeceshi6.frii.site"
       }
     },
     {
-      "tag": "🇸🇬[www.v2nodes.com] vless-SG-1... #2",
-      "server": "104.16.244.34",
-      "server_port": 2053,
+      "tag": "美国+CloudFlare节点",
+      "server": "172.64.150.43",
+      "server_port": 2052,
       "type": "vless",
-      "uuid": "97514cec-cf70-42b1-9743-3f89122adc8e",
+      "uuid": "5744e593-1cc8-48fa-b8ca-57cd494fe35b",
       "flow": "",
       "transport": {
         "type": "ws",
-        "path": "/?ed=2560fp=chrome",
+        "path": "/rain1226",
         "headers": {
-          "Host": "cffq.pages.dev"
+          "Host": "eu02.123450908.xyz"
+        }
+      }
+    },
+    {
+      "tag": "🇸🇬 新加坡 | SGP #1",
+      "server": "104.18.35.86",
+      "server_port": 2083,
+      "type": "vless",
+      "uuid": "a1de0630-5786-48a0-84f6-dc6f2de10d6d",
+      "flow": "",
+      "transport": {
+        "type": "ws",
+        "path": "/fp=unsafefp=chromefp=chrome",
+        "headers": {
+          "Host": "vlsovip.1d.mom"
         }
       },
       "tls": {
         "enabled": true,
-        "server_name": "cffq.pages.dev"
+        "server_name": "vlsovip.1d.mom"
+      }
+    },
+    {
+      "tag": "🇸🇬[www.v2nodes.com] vless-SG-7...",
+      "server": "104.18.109.147",
+      "server_port": 2052,
+      "type": "vless",
+      "uuid": "c29d39bd-92a4-45db-bb61-56013998617c",
+      "flow": "",
+      "transport": {
+        "type": "ws",
+        "path": "/Telegram-XV2ry2?ed=2048",
+        "headers": {
+          "Host": "www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com"
+        }
       }
     },
     {
       "tag": "🇺🇸[www.v2nodes.com] vless-US-1...",
+      "server": "23.227.38.76",
+      "server_port": 443,
+      "type": "vless",
+      "uuid": "531d9e93-53be-4f05-a9c1-33490d4da2f3",
+      "flow": "",
+      "transport": {
+        "type": "ws",
+        "path": "/imagessecurity=tls",
+        "headers": {
+          "Host": "eeeccc.ttttlefjljl.xyz"
+        }
+      }
+    },
+    {
+      "tag": "🇩🇪 德国 | DEU #6",
+      "server": "185.16.110.62",
+      "server_port": 2052,
+      "type": "vless",
+      "uuid": "85432578-96fd-4613-a255-e235a81cc94b",
+      "flow": "",
+      "transport": {
+        "type": "ws",
+        "path": "/?ed=2052",
+        "headers": {
+          "Host": "cd90.u8o.lol"
+        }
+      }
+    },
+    {
+      "tag": "美国+CloudFlare节点",
+      "server": "104.19.50.28",
+      "server_port": 443,
+      "type": "vless",
+      "uuid": "2b181a3a-c001-4145-845a-5d43a43837d5",
+      "flow": "",
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "vpn-1fj.pages.dev"
+        }
+      },
+      "tls": {
+        "enabled": true,
+        "server_name": "vpn-1fj.pages.dev"
+      }
+    },
+    {
+      "tag": "🇺🇸[www.v2nodes.com] vless-US-1... #3",
       "server": "188.114.98.0",
       "server_port": 443,
       "type": "vless",
@@ -61,369 +140,53 @@
       }
     },
     {
-      "tag": "🏳[www.v2nodes.com] vless- #11",
-      "server": "172.64.154.113",
+      "tag": "🇺🇸[www.v2nodes.com] vless-US-1... #8",
+      "server": "156.229.167.109",
       "server_port": 8443,
       "type": "vless",
-      "uuid": "53bbdad4-2f4e-45db-8df4-fa491a6a7227",
+      "uuid": "eb8c97f7-a154-4442-91b0-54c0d055ad0b",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "github.githubassets.com"
+      }
+    },
+    {
+      "tag": "🇩🇪 德国 | DEU #3",
+      "server": "104.26.14.111",
+      "server_port": 443,
+      "type": "vless",
+      "uuid": "9be9e1e4-d1fc-4423-b22d-cd07a4381acb",
       "flow": "",
       "transport": {
         "type": "ws",
-        "path": "/proxyip=ProxyIP.JP.CMLiussss.netfp=chrome",
+        "path": "/fp=randomfp=chrome",
         "headers": {
-          "Host": "freeceshi6.frii.site"
+          "Host": "cj1-e06.pages.dev"
         }
       },
       "tls": {
         "enabled": true,
-        "server_name": "freeceshi6.frii.site"
+        "server_name": "cj1-e06.pages.dev"
       }
     },
     {
-      "tag": "美国+CloudFlare节点",
-      "server": "162.159.135.234",
-      "server_port": 2096,
+      "tag": "🇯🇵[www.v2nodes.com] vless-JP-1... #3",
+      "server": "104.18.153.10",
+      "server_port": 443,
       "type": "vless",
-      "uuid": "5d7b401c-78fa-4254-872e-6d42bf7e75ec",
+      "uuid": "4e4f1f70-5e56-4a76-bb9d-db087f4690c4",
       "flow": "",
       "transport": {
         "type": "ws",
-        "path": "/p",
+        "path": "/tyxywsfp=unsafe",
         "headers": {
-          "Host": "vp8.1145678.xyz"
+          "Host": "jp3.yohototo.top"
         }
       },
       "tls": {
         "enabled": true,
-        "server_name": "vp8.1145678.xyz"
-      }
-    },
-    {
-      "tag": "🇳🇱NL_1|3.0MB/s",
-      "server": "104.21.70.21",
-      "server_port": 8080,
-      "type": "vless",
-      "uuid": "a8b1d666-d3ba-4b17-90c4-ba7514c74f78",
-      "flow": "",
-      "transport": {
-        "type": "ws",
-        "path": "/xiron",
-        "headers": {
-          "Host": "xstack.mahanfixe.workers.dev"
-        }
-      }
-    },
-    {
-      "tag": "🇵🇱 波兰 | POL #1",
-      "server": "45.67.215.204",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "7a42d986-f0b8-46e7-82cf-9516e168a613",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "51.baklajann.ru"
-      }
-    },
-    {
-      "tag": "🇸🇬 新加坡 | SGP #5",
-      "server": "104.18.41.145",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "4d945644-69ab-47e0-98b3-d43a6313135d",
-      "flow": "",
-      "transport": {
-        "type": "ws",
-        "path": "/vl/SaXqikbSPA3ImtmZKAFin?ed=2560fp=chrome",
-        "headers": {
-          "Host": "mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV"
-        }
-      },
-      "tls": {
-        "enabled": true,
-        "server_name": "mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV"
-      }
-    },
-    {
-      "tag": "🇺🇸 美国 | USA #11",
-      "server": "23.227.38.171",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "531d9e93-53be-4f05-a9c1-33490d4da2f3",
-      "flow": "",
-      "transport": {
-        "type": "ws",
-        "path": "/imagessecurity=tls",
-        "headers": {
-          "Host": "eeeccc.ttttlefjljl.xyz"
-        }
-      }
-    },
-    {
-      "tag": "🇳🇱 荷兰 | NLD #1",
-      "server": "185.16.110.62",
-      "server_port": 2052,
-      "type": "vless",
-      "uuid": "85432578-96fd-4613-a255-e235a81cc94b",
-      "flow": "",
-      "transport": {
-        "type": "ws",
-        "path": "/?ed=2052",
-        "headers": {
-          "Host": "cd90.u8o.lol"
-        }
-      }
-    },
-    {
-      "tag": "🇸🇬[www.v2nodes.com] vless-SG-1... #1",
-      "server": "172.64.146.181",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "366449c5-ac1e-4314-8142-27a6b1c8c0fb",
-      "flow": "",
-      "transport": {
-        "type": "ws",
-        "path": "/yn-3ba202c6491cfp=chrome",
-        "headers": {
-          "Host": "sg2-cdn.rip.lgbt"
-        }
-      },
-      "tls": {
-        "enabled": true,
-        "server_name": "sg2-cdn.rip.lgbt"
-      }
-    },
-    {
-      "tag": "🇮🇳[www.v2nodes.com] vless-IN-1... #1",
-      "server": "104.25.252.78",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "84d4b268-0a82-4c9d-9517-03ea78e8d505",
-      "flow": "",
-      "transport": {
-        "type": "ws",
-        "path": "/vless/84d4b268-0a82-4c9d-9517-03ea78e8d505fp=chrome",
-        "headers": {
-          "Host": "3xui.995677.xyz"
-        }
-      },
-      "tls": {
-        "enabled": true,
-        "server_name": "3xui.995677.xyz"
-      }
-    },
-    {
-      "tag": "🇸🇬[www.v2nodes.com] vless-SG-7...",
-      "server": "104.18.109.147",
-      "server_port": 2052,
-      "type": "vless",
-      "uuid": "c29d39bd-92a4-45db-bb61-56013998617c",
-      "flow": "",
-      "transport": {
-        "type": "ws",
-        "path": "/Telegram-XV2ry2?ed=2048",
-        "headers": {
-          "Host": "www.speedtest.net.www.1google.com.bing.com.visa.com.tls.xv98.ip-ddns.com"
-        }
-      }
-    },
-    {
-      "tag": "🇸🇬[www.v2nodes.com] vless-SG #2",
-      "server": "27.50.48.6",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "c98a16e4-0dc5-42f0-b3db-30f04525c123",
-      "flow": "",
-      "transport": {
-        "type": "ws",
-        "path": "/fp=chromesecurity=tls",
-        "headers": {
-          "Host": "vless2-8vx.pages.dev"
-        }
-      }
-    },
-    {
-      "tag": "🇫🇷[www.v2nodes.com] vless-FR-1...",
-      "server": "188.114.99.137",
-      "server_port": 80,
-      "type": "vless",
-      "uuid": "c762af05-2e92-4133-bc30-8cf45dd40a28",
-      "flow": "",
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "suh.cryptofront.uk"
-        }
-      }
-    },
-    {
-      "tag": "🇸🇬SG_1|4.1MB/s",
-      "server": "188.164.248.110",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "13134515-adc7-404b-8d2a-f9ad99e8dcbd",
-      "flow": "",
-      "transport": {
-        "type": "ws",
-        "path": "/fp=chrome",
-        "headers": {
-          "Host": "imanvipreserved.pages.dev"
-        }
-      },
-      "tls": {
-        "enabled": true,
-        "server_name": "imanvipreserved.pages.dev"
-      }
-    },
-    {
-      "tag": "美国1|@ripaojiedian",
-      "server": "172.233.129.172",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "40a4b915-5e6f-4316-9bb1-e899f30608e3",
-      "flow": "",
-      "transport": {
-        "type": "ws",
-        "path": "/wsflow=",
-        "headers": {
-          "Host": "itunes.apple.com"
-        }
-      },
-      "tls": {
-        "enabled": true,
-        "server_name": "itunes.apple.com"
-      }
-    },
-    {
-      "tag": "🇺🇸US_1|1.7MB/s",
-      "server": "cf.877774.xyz",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "53580685-9d8b-42ca-9b84-c93765d9b952",
-      "flow": "",
-      "transport": {
-        "type": "ws",
-        "path": "/vl-53580685fp=chrome",
-        "headers": {
-          "Host": "institutes-creativity-cards-affairs.trycloudflare.com"
-        }
-      },
-      "tls": {
-        "enabled": true,
-        "server_name": "institutes-creativity-cards-affairs.trycloudflare.com"
-      }
-    },
-    {
-      "tag": "🇩🇪DE_16|3.7MB/s",
-      "server": "172.67.67.89",
-      "server_port": 2083,
-      "type": "vless",
-      "uuid": "bba95b1f-f48c-454b-897b-a6c6bc307df1",
-      "flow": "",
-      "transport": {
-        "type": "ws",
-        "path": "/fp=chrome",
-        "headers": {
-          "Host": "edge.yzkvm.top"
-        }
-      },
-      "tls": {
-        "enabled": true,
-        "server_name": "edge.yzkvm.top"
-      }
-    },
-    {
-      "tag": "🇺🇸US_9|2.2MB/s",
-      "server": "163.47.134.242",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "92e8d9dc-8e3b-4f81-a278-d18c6bf1b962",
-      "flow": "",
-      "transport": {
-        "type": "ws",
-        "path": "/ws?ip=163.47.134.242:443fp=chrome",
-        "headers": {
-          "Host": "app-base-njw3ky.pages.dev"
-        }
-      },
-      "tls": {
-        "enabled": true,
-        "server_name": "app-base-njw3ky.pages.dev",
-        "alpn": [
-          "http/1.1"
-        ]
-      }
-    },
-    {
-      "tag": "美国|@ripaojiedian",
-      "server": "172.235.36.11",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "a15c47e7-0d24-4e82-a759-891d0e951a01",
-      "flow": "",
-      "transport": {
-        "type": "ws",
-        "path": "/wsflow=",
-        "headers": {
-          "Host": "itunes.apple.com"
-        }
-      },
-      "tls": {
-        "enabled": true,
-        "server_name": "itunes.apple.com"
-      }
-    },
-    {
-      "tag": "🇺🇸 美国 | USA #4",
-      "server": "23.227.38.48",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "531d9e93-53be-4f05-a9c1-33490d4da2f3",
-      "flow": "",
-      "transport": {
-        "type": "ws",
-        "path": "/imagessecurity=tls",
-        "headers": {
-          "Host": "uub01.gg9901.uk"
-        }
-      }
-    },
-    {
-      "tag": "🇺🇸 美国 | USA #12",
-      "server": "23.227.38.221",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "531d9e93-53be-4f05-a9c1-33490d4da2f3",
-      "flow": "",
-      "transport": {
-        "type": "ws",
-        "path": "/imagessecurity=tls",
-        "headers": {
-          "Host": "eeeccc.ttttlefjljl.xyz"
-        }
-      }
-    },
-    {
-      "tag": "🇩🇪DE_9|4.5MB/s",
-      "server": "172.67.67.89",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "4859c235-2530-4062-9a0b-ea859cbbf861",
-      "flow": "",
-      "transport": {
-        "type": "ws",
-        "path": "/?ed=2560fp=ios",
-        "headers": {
-          "Host": "1.proxy2.us.ci."
-        }
-      },
-      "tls": {
-        "enabled": true,
-        "server_name": "1.proxy2.us.ci.",
-        "alpn": [
-          "h3,h2,http/1.1"
-        ]
+        "server_name": "jp3.yohototo.top"
       }
     },
     {
@@ -446,53 +209,229 @@
       }
     },
     {
-      "tag": "🇲🇾 马来西亚 | MYS #3",
-      "server": "23.227.38.61",
-      "server_port": 443,
-      "type": "trojan",
-      "password": "531d9e93-53be-4f05-a9c1-33490d4da2f3",
+      "tag": "🇸🇬[www.v2nodes.com] vless-SG-1... #1",
+      "server": "104.16.244.34",
+      "server_port": 2053,
+      "type": "vless",
+      "uuid": "97514cec-cf70-42b1-9743-3f89122adc8e",
+      "flow": "",
+      "transport": {
+        "type": "ws",
+        "path": "/?ed=2560fp=chrome",
+        "headers": {
+          "Host": "cffq.pages.dev"
+        }
+      },
       "tls": {
         "enabled": true,
-        "server_name": "44-ml-1.ccc4vortex.top"
+        "server_name": "cffq.pages.dev"
       }
     },
     {
-      "tag": "🇺🇸[www.v2nodes.com] vless-US-1... #6",
-      "server": "156.229.167.109",
+      "tag": "🇩🇪DE_8|2.3MB/s",
+      "server": "104.21.62.113",
       "server_port": 8443,
       "type": "vless",
-      "uuid": "eb8c97f7-a154-4442-91b0-54c0d055ad0b",
+      "uuid": "cbfdab46-e183-4cc3-bab9-df954c8c601e",
       "flow": "",
+      "transport": {
+        "type": "ws",
+        "path": "/vless-ws",
+        "headers": {
+          "Host": "cdn.memegift.ir"
+        }
+      },
       "tls": {
         "enabled": true,
-        "server_name": "github.githubassets.com"
+        "server_name": "cdn.memegift.ir"
       }
     },
     {
-      "tag": "🇺🇸[www.v2nodes.com] vless-US-1... #5",
-      "server": "148.135.86.162",
-      "server_port": 10000,
+      "tag": "🇳🇱 荷兰 | NLD #2",
+      "server": "172.67.133.103",
+      "server_port": 443,
       "type": "vless",
-      "uuid": "327b1113-049e-4256-8d72-8815643dbb65",
-      "flow": "xtls-rprx-vision",
+      "uuid": "5f11c240-89df-494c-9c81-8b619023bb58",
+      "flow": "",
+      "transport": {
+        "type": "ws",
+        "path": "/?ed=2048fp=chromefp=chromefp=chrome",
+        "headers": {
+          "Host": "789156.xyz"
+        }
+      },
       "tls": {
         "enabled": true,
-        "server_name": "addons.mozilla.org"
+        "server_name": "789156.xyz"
       }
     },
     {
-      "tag": "🇺🇸 美国 | USA #3",
-      "server": "rrrrr.260920-006.ccwu.cc",
+      "tag": "🇺🇸[www.v2nodes.com] vless-US-1... #2",
+      "server": "23.227.38.48",
+      "server_port": 443,
+      "type": "vless",
+      "uuid": "531d9e93-53be-4f05-a9c1-33490d4da2f3",
+      "flow": "",
+      "transport": {
+        "type": "ws",
+        "path": "/imagessecurity=tls",
+        "headers": {
+          "Host": "uub01.gg9901.uk"
+        }
+      }
+    },
+    {
+      "tag": "🇺🇸[www.v2nodes.com] vless-US-1... #4",
+      "server": "h3.1free.us.ci",
+      "server_port": 443,
+      "type": "vless",
+      "uuid": "2377a148-5e9b-431f-93f4-a1bbaa3dabe9",
+      "flow": "",
+      "transport": {
+        "type": "ws",
+        "path": "/57252d2116d6439ffp=chrome",
+        "headers": {
+          "Host": "h3.1free.us.ci"
+        }
+      },
+      "tls": {
+        "enabled": true,
+        "server_name": "h3.1free.us.ci"
+      }
+    },
+    {
+      "tag": "??[www.v2nodes.com] vless-AT-3...",
+      "server": "speedtest.org",
+      "server_port": 80,
+      "type": "vless",
+      "uuid": "8dbcaf09-aa30-4367-9d8e-2762e66141d1",
+      "flow": "",
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "WwW.SpeedTest.Net.WhiteBer.InsisTom.D6625996.V20.SiMansaNaT.Ir."
+        }
+      }
+    },
+    {
+      "tag": "🇫🇷[www.v2nodes.com] vless-FR-1...",
+      "server": "188.114.99.137",
+      "server_port": 80,
+      "type": "vless",
+      "uuid": "c762af05-2e92-4133-bc30-8cf45dd40a28",
+      "flow": "",
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "suh.cryptofront.uk"
+        }
+      }
+    },
+    {
+      "tag": "美国|@ripaojiedian",
+      "server": "172.235.36.11",
+      "server_port": 443,
+      "type": "vless",
+      "uuid": "a15c47e7-0d24-4e82-a759-891d0e951a01",
+      "flow": "",
+      "transport": {
+        "type": "ws",
+        "path": "/wsflow=",
+        "headers": {
+          "Host": "itunes.apple.com"
+        }
+      },
+      "tls": {
+        "enabled": true,
+        "server_name": "itunes.apple.com"
+      }
+    },
+    {
+      "tag": "🇺🇸 美国 | USA #12",
+      "server": "bbbbb.1111-08.ccwu.cc",
       "server_port": 443,
       "type": "vless",
       "uuid": "ec613575-5972-41c9-a50f-9577bcd96ce3",
       "flow": "",
       "tls": {
         "enabled": true,
-        "server_name": "rrrrr.260920-006.ccwu.cc",
+        "server_name": "bbbbb.1111-08.ccwu.cc",
         "alpn": [
           "http/1.1"
         ]
+      }
+    },
+    {
+      "tag": "美国1|@ripaojiedian",
+      "server": "172.233.129.172",
+      "server_port": 443,
+      "type": "vless",
+      "uuid": "40a4b915-5e6f-4316-9bb1-e899f30608e3",
+      "flow": "",
+      "transport": {
+        "type": "ws",
+        "path": "/wsflow=",
+        "headers": {
+          "Host": "itunes.apple.com"
+        }
+      },
+      "tls": {
+        "enabled": true,
+        "server_name": "itunes.apple.com"
+      }
+    },
+    {
+      "tag": "🇨🇦[www.v2nodes.com] trojan-CA-... #3",
+      "server": "216.152.147.152",
+      "server_port": 443,
+      "type": "trojan",
+      "password": "0ab6c98dae3b48e8b9c4a776b6c9c19a",
+      "tls": {
+        "enabled": true,
+        "server_name": "216.152.147.152"
+      }
+    },
+    {
+      "tag": "🇨🇦[www.v2nodes.com] trojan-CA-... #5",
+      "server": "216.152.147.79",
+      "server_port": 443,
+      "type": "trojan",
+      "password": "0ab6c98dae3b48e8b9c4a776b6c9c19a",
+      "tls": {
+        "enabled": true,
+        "server_name": "blog.connectingpeoplewithgreatjobs.com"
+      }
+    },
+    {
+      "tag": "🇺🇸 美国 | USA #10",
+      "server": "38.47.116.125",
+      "server_port": 443,
+      "type": "vless",
+      "uuid": "8fcbb453-717d-4b29-8645-7e195c8daa26",
+      "flow": "",
+      "transport": {
+        "type": "ws",
+        "path": "/video/Q0QXGxJRFwkPQ0RFCg8YQFpWXkxYVVhIFV8TCwVbFlNTTwMOAUhRUlQWGRFdWENDRhcHVgUBUA==fp=chrome",
+        "headers": {
+          "Host": "xzf.wzs.cs.do"
+        }
+      },
+      "tls": {
+        "enabled": true,
+        "server_name": "xzf.wzs.cs.do"
+      }
+    },
+    {
+      "tag": "🇨🇦[www.v2nodes.com] trojan-CA-... #4",
+      "server": "216.152.147.74",
+      "server_port": 443,
+      "type": "trojan",
+      "password": "0ab6c98dae3b48e8b9c4a776b6c9c19a",
+      "tls": {
+        "enabled": true,
+        "server_name": "216.152.147.74"
       }
     },
     {
@@ -515,582 +454,15 @@
       }
     },
     {
-      "tag": "🇺🇸 美国 | USA #6",
-      "server": "23.227.38.76",
+      "tag": "🇨🇦[www.v2nodes.com] vless-CA-1... #4",
+      "server": "209.200.246.148",
       "server_port": 443,
       "type": "vless",
-      "uuid": "531d9e93-53be-4f05-a9c1-33490d4da2f3",
-      "flow": "",
-      "transport": {
-        "type": "ws",
-        "path": "/imagessecurity=tls",
-        "headers": {
-          "Host": "eeeccc.ttttlefjljl.xyz"
-        }
-      }
-    },
-    {
-      "tag": "🇺🇸 美国 | USA #12",
-      "server": "r.260920-006.ccwu.cc",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "ec613575-5972-41c9-a50f-9577bcd96ce3",
-      "flow": "",
+      "uuid": "ca52e2b6-fb9f-4dac-b6dc-49da9923f251",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "r.260920-006.ccwu.cc",
-        "alpn": [
-          "http/1.1"
-        ]
-      }
-    },
-    {
-      "tag": "🇺🇸 美国 | USA #17",
-      "server": "rrrrrrrr.r0-4.cc.cd",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "da988d4c-540f-4719-896e-a878812bad69",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "rrrrrrrr.r0-4.cc.cd",
-        "alpn": [
-          "http/1.1"
-        ]
-      }
-    },
-    {
-      "tag": "🇳🇱[www.v2nodes.com] vless-NL-1... #2",
-      "server": "d1lruvm1fs0rkb.cloudfront.net",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "f8b63f3a-d418-499f-9d00-2b33f90199d5",
-      "flow": "",
-      "transport": {
-        "type": "ws",
-        "path": "/fp=chrome",
-        "headers": {
-          "Host": "d1lruvm1fs0rkb.cloudfront.net"
-        }
-      },
-      "tls": {
-        "enabled": true,
-        "server_name": "d1lruvm1fs0rkb.cloudfront.net"
-      }
-    },
-    {
-      "tag": "🇸🇬 新加坡 | SGP #3",
-      "server": "www.buydomains.com",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "4d945644-69ab-47e0-98b3-d43a6313135d",
-      "flow": "",
-      "transport": {
-        "type": "ws",
-        "path": "/vl/SaXqikbSPA3ImtmZKAFin?ed=2560fp=chromefp=chrome",
-        "headers": {
-          "Host": "mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV"
-        }
-      },
-      "tls": {
-        "enabled": true,
-        "server_name": "mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV"
-      }
-    },
-    {
-      "tag": "🇺🇸US_8|1.7MB/s",
-      "server": "radar.cloudflare.com",
-      "server_port": 8080,
-      "type": "vless",
-      "uuid": "cfa71937-73d5-4eb8-9b25-eadecd944803",
-      "flow": "",
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "sh-harand.shcharand00.workers.dev"
-        }
-      }
-    },
-    {
-      "tag": "🇺🇸 美国 | USA #28",
-      "server": "rrr.260920-006.ccwu.cc",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "ec613575-5972-41c9-a50f-9577bcd96ce3",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "rrr.260920-006.ccwu.cc",
-        "alpn": [
-          "http/1.1"
-        ]
-      }
-    },
-    {
-      "tag": "🇺🇸 美国 | USA #9",
-      "server": "q.99944444.xyz",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "d2f2639b-ff62-4553-abce-d75e231b300c",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "q.99944444.xyz",
-        "alpn": [
-          "http/1.1"
-        ]
-      }
-    },
-    {
-      "tag": "??[www.v2nodes.com] vless-AT-3...",
-      "server": "speedtest.org",
-      "server_port": 80,
-      "type": "vless",
-      "uuid": "8dbcaf09-aa30-4367-9d8e-2762e66141d1",
-      "flow": "",
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "WwW.SpeedTest.Net.WhiteBer.InsisTom.D6625996.V20.SiMansaNaT.Ir."
-        }
-      }
-    },
-    {
-      "tag": "🇺🇸 美国 | USA #24",
-      "server": "qqqqqq.99944444.xyz",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "d2f2639b-ff62-4553-abce-d75e231b300c",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "qqqqqq.99944444.xyz",
-        "alpn": [
-          "http/1.1"
-        ]
-      }
-    },
-    {
-      "tag": "🇺🇸 美国 | USA #1",
-      "server": "ddddddd.r0-6.cc.cd",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "da988d4c-540f-4719-896e-a878812bad69",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "ddddddd.r0-6.cc.cd",
-        "alpn": [
-          "http/1.1"
-        ]
-      }
-    },
-    {
-      "tag": "🇺🇸US_10|1.1MB/s",
-      "server": "23.95.123.103",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "92e8d9dc-8e3b-4f81-a278-d18c6bf1b962",
-      "flow": "",
-      "transport": {
-        "type": "ws",
-        "path": "/ws?ip=23.95.123.103:443fp=chrome",
-        "headers": {
-          "Host": "app-base-njw3ky.pages.dev"
-        }
-      },
-      "tls": {
-        "enabled": true,
-        "server_name": "app-base-njw3ky.pages.dev",
-        "alpn": [
-          "http/1.1"
-        ]
-      }
-    },
-    {
-      "tag": "🇺🇸 美国 | USA #16",
-      "server": "ddd.r0-6.cc.cd",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "da988d4c-540f-4719-896e-a878812bad69",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "ddd.r0-6.cc.cd",
-        "alpn": [
-          "http/1.1"
-        ]
-      }
-    },
-    {
-      "tag": "🇺🇸 美国 | USA #8",
-      "server": "rrr.r0-4.cc.cd",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "da988d4c-540f-4719-896e-a878812bad69",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "rrr.r0-4.cc.cd",
-        "alpn": [
-          "http/1.1"
-        ]
-      }
-    },
-    {
-      "tag": "🇬🇧 英国 | GBR #1",
-      "server": "eukhost.com",
-      "server_port": 443,
-      "type": "trojan",
-      "password": "531d9e93-53be-4f05-a9c1-33490d4da2f3",
-      "tls": {
-        "enabled": true,
-        "server_name": "0o3vr2n5k2.bpuk2026.top"
-      }
-    },
-    {
-      "tag": "🇺🇸 美国 | USA #19",
-      "server": "sssss.444411111.xyz",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "d2f2639b-ff62-4553-abce-d75e231b300c",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "sssss.444411111.xyz",
-        "alpn": [
-          "http/1.1"
-        ]
-      }
-    },
-    {
-      "tag": "🇺🇸 美国 | USA #18",
-      "server": "qqqq.99944444.xyz",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "d2f2639b-ff62-4553-abce-d75e231b300c",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "qqqq.99944444.xyz",
-        "alpn": [
-          "http/1.1"
-        ]
-      }
-    },
-    {
-      "tag": "🇺🇸 美国 | USA #34",
-      "server": "sss.444411111.xyz",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "d2f2639b-ff62-4553-abce-d75e231b300c",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "sss.444411111.xyz",
-        "alpn": [
-          "http/1.1"
-        ]
-      }
-    },
-    {
-      "tag": "🇺🇸 美国 | USA #7",
-      "server": "s.444411111.xyz",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "d2f2639b-ff62-4553-abce-d75e231b300c",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "s.444411111.xyz",
-        "alpn": [
-          "http/1.1"
-        ]
-      }
-    },
-    {
-      "tag": "🇺🇸 美国 | USA #31",
-      "server": "qqqqq.99944444.xyz",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "d2f2639b-ff62-4553-abce-d75e231b300c",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "qqqqq.99944444.xyz",
-        "alpn": [
-          "http/1.1"
-        ]
-      }
-    },
-    {
-      "tag": "🇺🇸 美国 | USA #25",
-      "server": "ssssss.22299999.xyz",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "da988d4c-540f-4719-896e-a878812bad69",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "ssssss.22299999.xyz",
-        "alpn": [
-          "http/1.1"
-        ]
-      }
-    },
-    {
-      "tag": "🇺🇸 美国 | USA #10",
-      "server": "5.78.155.4",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "5d7b401c-78fa-4254-872e-6d42bf7e75ec",
-      "flow": "",
-      "transport": {
-        "type": "ws",
-        "path": "/pdf/out.htmlfp=chrome",
-        "headers": {
-          "Host": "v1n4.11676767.xyz"
-        }
-      },
-      "tls": {
-        "enabled": true,
-        "server_name": "v1n4.11676767.xyz"
-      }
-    },
-    {
-      "tag": "🇳🇱NL_5|2.7MB/s",
-      "server": "789156.xyz",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "5f11c240-89df-494c-9c81-8b619023bb58",
-      "flow": "",
-      "transport": {
-        "type": "ws",
-        "path": "/fp=chrome",
-        "headers": {
-          "Host": "789156.xyz"
-        }
-      },
-      "tls": {
-        "enabled": true,
-        "server_name": "789156.xyz"
-      }
-    },
-    {
-      "tag": "🇺🇸 美国 | USA #23",
-      "server": "dd.r0-6.cc.cd",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "da988d4c-540f-4719-896e-a878812bad69",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "dd.r0-6.cc.cd",
-        "alpn": [
-          "http/1.1"
-        ]
-      }
-    },
-    {
-      "tag": "🇺🇸 美国 | USA #27",
-      "server": "qqqqqqq.99944444.xyz",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "d2f2639b-ff62-4553-abce-d75e231b300c",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "qqqqqqq.99944444.xyz",
-        "alpn": [
-          "http/1.1"
-        ]
-      }
-    },
-    {
-      "tag": "🇺🇸[www.v2nodes.com] vless-US-1... #3",
-      "server": "172.66.213.98",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "366449c5-ac1e-4314-8142-27a6b1c8c0fb",
-      "flow": "",
-      "transport": {
-        "type": "ws",
-        "path": "/yn-lax-fb366a66e8526ebc4a311464fp=chrome",
-        "headers": {
-          "Host": "us5-cdn.xyn.lgbt"
-        }
-      },
-      "tls": {
-        "enabled": true,
-        "server_name": "us5-cdn.xyn.lgbt"
-      }
-    },
-    {
-      "tag": "🇺🇸 美国 | USA #5",
-      "server": "qqqqqqqq.99944444.xyz",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "d2f2639b-ff62-4553-abce-d75e231b300c",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "qqqqqqqq.99944444.xyz",
-        "alpn": [
-          "http/1.1"
-        ]
-      }
-    },
-    {
-      "tag": "🇫🇷[www.v2nodes.com] vless-FR-1...",
-      "server": "ipfast.kingmna.com",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "c6b0a7f0-4a4e-47aa-975a-35988278ab85",
-      "flow": "",
-      "transport": {
-        "type": "ws",
-        "path": "/fp=chrome",
-        "headers": {
-          "Host": "fraboijji.global.ssl.fastly.net."
-        }
-      },
-      "tls": {
-        "enabled": true,
-        "server_name": "cdn.akamai.steamstatic.com"
-      }
-    },
-    {
-      "tag": "🇺🇸 美国 | USA #33",
-      "server": "bbb.1111-08.ccwu.cc",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "ec613575-5972-41c9-a50f-9577bcd96ce3",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "bbb.1111-08.ccwu.cc",
-        "alpn": [
-          "http/1.1"
-        ]
-      }
-    },
-    {
-      "tag": "🇺🇸 美国 | USA #13",
-      "server": "bb.1111-08.ccwu.cc",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "ec613575-5972-41c9-a50f-9577bcd96ce3",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "bb.1111-08.ccwu.cc",
-        "alpn": [
-          "http/1.1"
-        ]
-      }
-    },
-    {
-      "tag": "🇺🇸[www.v2nodes.com] vless-US-1... #1",
-      "server": "h3.1free.us.ci",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "2377a148-5e9b-431f-93f4-a1bbaa3dabe9",
-      "flow": "",
-      "transport": {
-        "type": "ws",
-        "path": "/57252d2116d6439ffp=chrome",
-        "headers": {
-          "Host": "h3.1free.us.ci"
-        }
-      },
-      "tls": {
-        "enabled": true,
-        "server_name": "h3.1free.us.ci"
-      }
-    },
-    {
-      "tag": "🇨🇦[www.v2nodes.com] vless-CA-1... #1",
-      "server": "www.visa.com",
-      "server_port": 2083,
-      "type": "vless",
-      "uuid": "bf14dc50-e9f2-49fd-8642-620446edeafb",
-      "flow": "",
-      "transport": {
-        "type": "ws",
-        "path": "/fp=chrome",
-        "headers": {
-          "Host": "v4-77j.pages.dev"
-        }
-      },
-      "tls": {
-        "enabled": true,
-        "server_name": "v4-77j.pages.dev"
-      }
-    },
-    {
-      "tag": "🇨🇦[www.v2nodes.com] trojan-CA-... #4",
-      "server": "216.152.147.74",
-      "server_port": 443,
-      "type": "trojan",
-      "password": "0ab6c98dae3b48e8b9c4a776b6c9c19a",
-      "tls": {
-        "enabled": true,
-        "server_name": "216.152.147.74"
-      }
-    },
-    {
-      "tag": "🇨🇦[www.v2nodes.com] trojan-CA-... #6",
-      "server": "216.152.147.152",
-      "server_port": 443,
-      "type": "trojan",
-      "password": "0ab6c98dae3b48e8b9c4a776b6c9c19a",
-      "tls": {
-        "enabled": true,
-        "server_name": "216.152.147.152"
-      }
-    },
-    {
-      "tag": "🇨🇦[www.v2nodes.com] trojan-CA-... #5",
-      "server": "216.152.147.79",
-      "server_port": 443,
-      "type": "trojan",
-      "password": "0ab6c98dae3b48e8b9c4a776b6c9c19a",
-      "tls": {
-        "enabled": true,
-        "server_name": "blog.connectingpeoplewithgreatjobs.com"
-      }
-    },
-    {
-      "tag": "🇺🇸 美国 | USA #3",
-      "server": "134.122.0.192",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "5d7b401c-78fa-4254-872e-6d42bf7e75ec",
-      "flow": "",
-      "transport": {
-        "type": "ws",
-        "path": "/pdf/out.htmlfp=chrome",
-        "headers": {
-          "Host": "v1n4.11676767.xyz"
-        }
-      },
-      "tls": {
-        "enabled": true,
-        "server_name": "v1n4.11676767.xyz"
-      }
-    },
-    {
-      "tag": "🇨🇦 加拿大 | CAN #1",
-      "server": "79.141.166.81",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "ba373a70-295f-482d-a471-8bc17b54e23b",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "hazelforge.xyz"
+        "server_name": "www.cloudflare.com"
       }
     },
     {
@@ -1102,201 +474,79 @@
       "password": "zDNVedRFPQexG9v"
     },
     {
-      "tag": "🏳[www.v2nodes.com] ss-",
-      "server": "51.79.49.116",
-      "server_port": 8882,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "kDWvXYZoTBcGkC4"
-    },
-    {
-      "tag": "🇨🇦[www.v2nodes.com] ss-CA-1546...",
-      "server": "51.222.155.113",
-      "server_port": 5601,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "Y6R9pAtvxxzmGC"
-    },
-    {
-      "tag": "🇨🇦[www.v2nodes.com] ss-CA-1558...",
-      "server": "51.222.200.165",
-      "server_port": 5000,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "Y6R9pAtvxxzmGC"
-    },
-    {
-      "tag": "🇨🇦[www.v2nodes.com] ss-CA-1559... #1",
-      "server": "51.79.85.185",
-      "server_port": 8118,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "cdBIDV42DCwnfIN"
-    },
-    {
-      "tag": "🇨🇦[www.v2nodes.com] ss-CA-1557...",
-      "server": "51.222.136.236",
-      "server_port": 8882,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "kDWvXYZoTBcGkC4"
-    },
-    {
-      "tag": "🇨🇦[www.v2nodes.com] ss-CA-1559...",
-      "server": "51.222.141.125",
-      "server_port": 445,
-      "type": "shadowsocks",
-      "method": "aes-256-gcm",
-      "password": "zDNVedRFPQexG9v"
-    },
-    {
-      "tag": "🇺🇸 美国 | USA #32",
-      "server": "ddddddd.as2-0.kdns.fr",
+      "tag": "🇺🇸[www.v2nodes.com] vless-US-1... #6",
+      "server": "198.247.127.131",
       "server_port": 443,
       "type": "vless",
-      "uuid": "da988d4c-540f-4719-896e-a878812bad69",
-      "flow": "",
+      "uuid": "59548d2d-5d7c-4328-aa81-0d5614da0c1b",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "ddddddd.as2-0.kdns.fr",
-        "alpn": [
-          "http/1.1"
-        ]
+        "server_name": "addons.mozilla.org"
       }
     },
     {
-      "tag": "🇺🇸 美国 | USA #29",
-      "server": "ssssssss.260920-3.kdns.fr",
-      "server_port": 443,
+      "tag": "🇺🇸[www.v2nodes.com] vless-US-1... #7",
+      "server": "148.135.86.162",
+      "server_port": 10000,
       "type": "vless",
-      "uuid": "ec613575-5972-41c9-a50f-9577bcd96ce3",
-      "flow": "",
+      "uuid": "327b1113-049e-4256-8d72-8815643dbb65",
+      "flow": "xtls-rprx-vision",
       "tls": {
         "enabled": true,
-        "server_name": "ssssssss.260920-3.kdns.fr",
-        "alpn": [
-          "http/1.1"
-        ]
+        "server_name": "addons.mozilla.org"
+      }
+    },
+    {
+      "tag": "🇨🇳 CN_73 #1",
+      "server": "sclass-01.catcat321.com",
+      "server_port": 20103,
+      "type": "trojan",
+      "password": "40a8a71b-91d3-4b63-9907-5e12ad2259c1",
+      "tls": {
+        "enabled": true,
+        "server_name": "hk.catxstar.com"
+      }
+    },
+    {
+      "tag": "🇨🇳 CN_71 #1",
+      "server": "sclass-01.catcat321.com",
+      "server_port": 20018,
+      "type": "trojan",
+      "password": "40a8a71b-91d3-4b63-9907-5e12ad2259c1",
+      "tls": {
+        "enabled": true,
+        "server_name": "hk.catxstar.com"
+      }
+    },
+    {
+      "tag": "🇨🇳 CN_72 #1",
+      "server": "sclass-01.catcat321.com",
+      "server_port": 20177,
+      "type": "trojan",
+      "password": "b179b8a4-9a98-44a0-a1f1-65b8e8cb20a9",
+      "tls": {
+        "enabled": true,
+        "server_name": "sg.catxstar.com"
       }
     },
     {
       "tag": "🇺🇸 美国 | USA #2",
-      "server": "dddddd.260920-1.kdns.fr",
-      "server_port": 443,
+      "server": "141.193.213.20",
+      "server_port": 8443,
       "type": "vless",
-      "uuid": "da988d4c-540f-4719-896e-a878812bad69",
+      "uuid": "131e581e-42c2-474d-a22f-91d19f5b4652",
       "flow": "",
+      "transport": {
+        "type": "ws",
+        "path": "/gigarayfp=firefox",
+        "headers": {
+          "Host": "sg16.gigaray.store"
+        }
+      },
       "tls": {
         "enabled": true,
-        "server_name": "dddddd.260920-1.kdns.fr",
-        "alpn": [
-          "http/1.1"
-        ]
-      }
-    },
-    {
-      "tag": "🇺🇸 美国 | USA #11",
-      "server": "ssss.260920-3.kdns.fr",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "ec613575-5972-41c9-a50f-9577bcd96ce3",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "ssss.260920-3.kdns.fr",
-        "alpn": [
-          "http/1.1"
-        ]
-      }
-    },
-    {
-      "tag": "🇺🇸 美国 | USA #6",
-      "server": "sss.260920-3.kdns.fr",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "ec613575-5972-41c9-a50f-9577bcd96ce3",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "sss.260920-3.kdns.fr",
-        "alpn": [
-          "http/1.1"
-        ]
-      }
-    },
-    {
-      "tag": "🇺🇸 美国 | USA #20",
-      "server": "ss.260920-3.kdns.fr",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "ec613575-5972-41c9-a50f-9577bcd96ce3",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "ss.260920-3.kdns.fr",
-        "alpn": [
-          "http/1.1"
-        ]
-      }
-    },
-    {
-      "tag": "🇺🇸 美国 | USA #30",
-      "server": "dddd.as2-0.kdns.fr",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "da988d4c-540f-4719-896e-a878812bad69",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "dddd.as2-0.kdns.fr",
-        "alpn": [
-          "http/1.1"
-        ]
-      }
-    },
-    {
-      "tag": "🇺🇸 美国 | USA #26",
-      "server": "sssss.260920-3.kdns.fr",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "ec613575-5972-41c9-a50f-9577bcd96ce3",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "sssss.260920-3.kdns.fr",
-        "alpn": [
-          "http/1.1"
-        ]
-      }
-    },
-    {
-      "tag": "🇺🇸 美国 | USA #10",
-      "server": "dd.260920-1.kdns.fr",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "da988d4c-540f-4719-896e-a878812bad69",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "dd.260920-1.kdns.fr",
-        "alpn": [
-          "http/1.1"
-        ]
-      }
-    },
-    {
-      "tag": "🇺🇸 美国 | USA #21",
-      "server": "ddddd.260920-1.kdns.fr",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "da988d4c-540f-4719-896e-a878812bad69",
-      "flow": "",
-      "tls": {
-        "enabled": true,
-        "server_name": "ddddd.260920-1.kdns.fr",
-        "alpn": [
-          "http/1.1"
-        ]
+        "server_name": "sg16.gigaray.store"
       }
     },
     {
@@ -1315,30 +565,72 @@
       }
     },
     {
-      "tag": "🇲🇾 马来西亚 | MYS #1",
-      "server": "34651e.cf.877774.xyz",
+      "tag": "🇨🇦[www.v2nodes.com] ss-CA-1559...",
+      "server": "51.222.141.125",
+      "server_port": 445,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "zDNVedRFPQexG9v"
+    },
+    {
+      "tag": "🇨🇦[www.v2nodes.com] ss-CA-1557...",
+      "server": "51.222.136.236",
+      "server_port": 8882,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "kDWvXYZoTBcGkC4"
+    },
+    {
+      "tag": "🇺🇸 美国 | USA #8",
+      "server": "bb.1111-08.ccwu.cc",
       "server_port": 443,
-      "type": "trojan",
-      "password": "531d9e93-53be-4f05-a9c1-33490d4da2f3",
+      "type": "vless",
+      "uuid": "ec613575-5972-41c9-a50f-9577bcd96ce3",
+      "flow": "",
       "tls": {
         "enabled": true,
-        "server_name": "44-ml-1.ccc4vortex.top"
+        "server_name": "bb.1111-08.ccwu.cc",
+        "alpn": [
+          "http/1.1"
+        ]
       }
     },
     {
-      "tag": "🇯🇵[www.v2nodes.com] ss-JP-9223...",
-      "server": "149.22.87.241",
-      "server_port": 443,
-      "type": "shadowsocks",
-      "method": "aes-128-gcm",
-      "password": "shadowsocks"
-    },
-    {
-      "tag": "日本1|@ripaojiedian",
-      "server": "139.162.91.228",
+      "tag": "🇺🇸 美国 | USA #5",
+      "server": "b.1111-08.ccwu.cc",
       "server_port": 443,
       "type": "vless",
-      "uuid": "911dce8c-a2d7-4267-acb4-1dec7cc360c4",
+      "uuid": "ec613575-5972-41c9-a50f-9577bcd96ce3",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "b.1111-08.ccwu.cc",
+        "alpn": [
+          "http/1.1"
+        ]
+      }
+    },
+    {
+      "tag": "🇺🇸 美国 | USA #6",
+      "server": "rrrrrr.r0-4.cc.cd",
+      "server_port": 443,
+      "type": "vless",
+      "uuid": "da988d4c-540f-4719-896e-a878812bad69",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "rrrrrr.r0-4.cc.cd",
+        "alpn": [
+          "http/1.1"
+        ]
+      }
+    },
+    {
+      "tag": "日本3|@ripaojiedian",
+      "server": "139.162.91.182",
+      "server_port": 443,
+      "type": "vless",
+      "uuid": "b4ec7f6b-b41e-4018-9f76-19204e138db9",
       "flow": "",
       "transport": {
         "type": "ws",
@@ -1372,27 +664,11 @@
       }
     },
     {
-      "tag": "🇯🇵[www.v2nodes.com] ss-JP-5141...",
-      "server": "149.22.87.204",
-      "server_port": 443,
-      "type": "shadowsocks",
-      "method": "aes-128-gcm",
-      "password": "shadowsocks"
-    },
-    {
-      "tag": "🇯🇵[www.v2nodes.com] ss-JP-1291...",
-      "server": "149.22.87.240",
-      "server_port": 443,
-      "type": "shadowsocks",
-      "method": "aes-128-gcm",
-      "password": "shadowsocks"
-    },
-    {
-      "tag": "日本|@ripaojiedian",
-      "server": "172.105.203.15",
+      "tag": "日本1|@ripaojiedian",
+      "server": "139.162.91.228",
       "server_port": 443,
       "type": "vless",
-      "uuid": "c8c9b995-b4b9-4915-9c7d-dee94aa733ba",
+      "uuid": "911dce8c-a2d7-4267-acb4-1dec7cc360c4",
       "flow": "",
       "transport": {
         "type": "ws",
@@ -1434,7 +710,7 @@
       "password": "123456"
     },
     {
-      "tag": "🇯🇵[www.v2nodes.com] vless-JP-1...",
+      "tag": "🇯🇵[www.v2nodes.com] vless-JP-1... #1",
       "server": "50.7.159.242",
       "server_port": 443,
       "type": "vless",
@@ -1446,96 +722,535 @@
       }
     },
     {
-      "tag": "日本3|@ripaojiedian",
-      "server": "139.162.91.182",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "b4ec7f6b-b41e-4018-9f76-19204e138db9",
-      "flow": "",
-      "transport": {
-        "type": "ws",
-        "path": "/wsflow=",
-        "headers": {
-          "Host": "itunes.apple.com"
-        }
-      },
-      "tls": {
-        "enabled": true,
-        "server_name": "itunes.apple.com"
-      }
+      "tag": "🇨🇦[www.v2nodes.com] ss-CA-1559... #1",
+      "server": "51.79.85.185",
+      "server_port": 8118,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "cdBIDV42DCwnfIN"
     },
     {
-      "tag": "🇭🇰[www.v2nodes.com] vless-HK-1...",
-      "server": "185.200.64.124",
-      "server_port": 443,
-      "type": "vless",
-      "uuid": "aff1b196-478c-425a-9403-7ea15d9aafdf",
-      "flow": "",
-      "transport": {
-        "type": "ws",
-        "path": "/487e07e6-2930-4e71-99b3-6792e5909f16fp=chrome",
-        "headers": {
-          "Host": "hkg.kkp.us.ci"
-        }
-      },
-      "tls": {
-        "enabled": true,
-        "server_name": "hkg.kkp.us.ci"
-      }
-    },
-    {
-      "tag": "🇩🇪 德国 | DEU #7",
-      "server": "quirivoo.ir",
-      "server_port": 2052,
-      "type": "vless",
-      "uuid": "dc780059-8b89-42d1-94eb-1c1d1bbbdd2f",
-      "flow": "",
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "quirivoo.ir"
-        }
-      }
-    },
-    {
-      "tag": "🇺🇸 美国 | USA #14",
-      "server": "rrrrr.r0-4.cc.cd",
+      "tag": "🇺🇸 美国 | USA #16",
+      "server": "ddddddd.as2-0.kdns.fr",
       "server_port": 443,
       "type": "vless",
       "uuid": "da988d4c-540f-4719-896e-a878812bad69",
       "flow": "",
       "tls": {
         "enabled": true,
-        "server_name": "rrrrr.r0-4.cc.cd",
+        "server_name": "ddddddd.as2-0.kdns.fr",
         "alpn": [
           "http/1.1"
         ]
       }
     },
     {
-      "tag": "🇯🇵JP_2|2.2MB/s",
-      "server": "212.192.221.107",
+      "tag": "🇺🇸 美国 | USA #1",
+      "server": "s.260920-3.kdns.fr",
       "server_port": 443,
       "type": "vless",
-      "uuid": "92e8d9dc-8e3b-4f81-a278-d18c6bf1b962",
+      "uuid": "ec613575-5972-41c9-a50f-9577bcd96ce3",
       "flow": "",
-      "transport": {
-        "type": "ws",
-        "path": "/ws?ip=212.192.221.107:443fp=chrome",
-        "headers": {
-          "Host": "app-base-njw3ky.pages.dev"
-        }
-      },
       "tls": {
         "enabled": true,
-        "server_name": "app-base-njw3ky.pages.dev",
+        "server_name": "s.260920-3.kdns.fr",
         "alpn": [
           "http/1.1"
         ]
       }
+    },
+    {
+      "tag": "🇺🇸 美国 | USA #13",
+      "server": "rrrrrrr.260920-006.ccwu.cc",
+      "server_port": 443,
+      "type": "vless",
+      "uuid": "ec613575-5972-41c9-a50f-9577bcd96ce3",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "rrrrrrr.260920-006.ccwu.cc",
+        "alpn": [
+          "http/1.1"
+        ]
+      }
+    },
+    {
+      "tag": "🇬🇧[www.v2nodes.com] ss-GB-1615... #1",
+      "server": "38.114.120.221",
+      "server_port": 19999,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇬🇧[www.v2nodes.com] ss-GB-1247...",
+      "server": "94.156.250.148",
+      "server_port": 7001,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "RexnBgU7EV5ADxG"
+    },
+    {
+      "tag": "🇬🇧[www.v2nodes.com] vless-GB-1... #3",
+      "server": "136.176.68.34",
+      "server_port": 443,
+      "type": "vless",
+      "uuid": "dbf3f074-3b18-43f3-b82a-debd8c879c69",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.apple.com"
+      }
+    },
+    {
+      "tag": "🇬🇧[www.v2nodes.com] ss-GB-1602...",
+      "server": "185.176.206.9",
+      "server_port": 19999,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇬🇧[www.v2nodes.com] ss-GB-1451...",
+      "server": "158.173.24.73",
+      "server_port": 443,
+      "type": "shadowsocks",
+      "method": "aes-128-gcm",
+      "password": "shadowsocks"
+    },
+    {
+      "tag": "🇳🇱[www.v2nodes.com] vless-NL-1... #6",
+      "server": "51.158.206.103",
+      "server_port": 23576,
+      "type": "vless",
+      "uuid": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "fuck.rkn"
+      }
+    },
+    {
+      "tag": "🇩🇪 德国 | DEU #15",
+      "server": "47.254.170.95",
+      "server_port": 443,
+      "type": "shadowsocks",
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+    },
+    {
+      "tag": "🇬🇧[www.v2nodes.com] ss-GB-8004...",
+      "server": "141.98.101.178",
+      "server_port": 443,
+      "type": "shadowsocks",
+      "method": "aes-128-gcm",
+      "password": "shadowsocks"
+    },
+    {
+      "tag": "🇳🇱[www.v2nodes.com] trojan-NL-... #3",
+      "server": "66.163.127.225",
+      "server_port": 443,
+      "type": "trojan",
+      "password": "0ab6c98dae3b48e8b9c4a776b6c9c19a",
+      "tls": {
+        "enabled": true,
+        "server_name": "cdn.indyourperfectremotetechjobfromthecomfortofhome.com"
+      }
+    },
+    {
+      "tag": "🇬🇧[www.v2nodes.com] vless-GB-1... #3",
+      "server": "130.12.242.106",
+      "server_port": 443,
+      "type": "vless",
+      "uuid": "bc058e69-0444-4c7b-98da-bd67f0b143da",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "deepl.com"
+      }
+    },
+    {
+      "tag": "🇳🇱[www.v2nodes.com] vless-NL-1... #4",
+      "server": "163.172.213.174",
+      "server_port": 80,
+      "type": "vless",
+      "uuid": "e73df646-1f62-41bf-8c50-653497d603d0",
+      "flow": "",
+      "transport": {
+        "type": "ws",
+        "path": "/vless/",
+        "headers": {
+          "Host": "SC-TheNetherlands2.09vpn.com"
+        }
+      }
+    },
+    {
+      "tag": "🇯🇵[www.v2nodes.com] ss-JP-5141...",
+      "server": "149.22.87.204",
+      "server_port": 443,
+      "type": "shadowsocks",
+      "method": "aes-128-gcm",
+      "password": "shadowsocks"
+    },
+    {
+      "tag": "🏳[www.v2nodes.com] trojan-",
+      "server": "193.108.119.78",
+      "server_port": 443,
+      "type": "trojan",
+      "password": "0ab6c98dae3b48e8b9c4a776b6c9c19a",
+      "tls": {
+        "enabled": true,
+        "server_name": "193.108.119.78"
+      }
+    },
+    {
+      "tag": "🇳🇱[www.v2nodes.com] trojan-NL-... #2",
+      "server": "66.163.127.215",
+      "server_port": 443,
+      "type": "trojan",
+      "password": "0ab6c98dae3b48e8b9c4a776b6c9c19a",
+      "tls": {
+        "enabled": true,
+        "server_name": "66.163.127.215"
+      }
+    },
+    {
+      "tag": "🇫🇷[www.v2nodes.com] ss-FR-1615... #1",
+      "server": "167.17.64.27",
+      "server_port": 19999,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇳🇱[www.v2nodes.com] ss-NL-1614...",
+      "server": "151.241.19.29",
+      "server_port": 19999,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇳🇱[www.v2nodes.com] ss-NL-1618...",
+      "server": "156.67.120.205",
+      "server_port": 51628,
+      "type": "shadowsocks",
+      "method": "chacha20-ietf-poly1305",
+      "password": "29ZZXVa34x7sC48w9FKQ54UKHiJJGTVgKFppBRgviLrVCAYVVyKZdD3obbpjCyk31V5b2G2d7xzqmaPBFdcheCVB9UQ4ZghF"
+    },
+    {
+      "tag": "🇩🇪[www.v2nodes.com] ss-DE-1608...",
+      "server": "8.211.56.98",
+      "server_port": 443,
+      "type": "shadowsocks",
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y="
+    },
+    {
+      "tag": "🇫🇷[www.v2nodes.com] ss-FR-1615... #3",
+      "server": "167.17.64.22",
+      "server_port": 19999,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇩🇪[www.v2nodes.com] vless-DE-1... #3",
+      "server": "82.118.19.153",
+      "server_port": 443,
+      "type": "vless",
+      "uuid": "adcaa148-7c66-4282-a81a-99ec8afa029d",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com"
+      }
+    },
+    {
+      "tag": "🇳🇱[www.v2nodes.com] vless-NL-1... #7",
+      "server": "51.158.206.25",
+      "server_port": 23576,
+      "type": "vless",
+      "uuid": "48ff2b70-e180-582f-8866-d9a2edeed5f5",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "fuck.rkn"
+      }
+    },
+    {
+      "tag": "🇳🇱[www.v2nodes.com] vless-NL-1... #2",
+      "server": "2.59.183.167",
+      "server_port": 443,
+      "type": "vless",
+      "uuid": "301d514e-4aa0-47b0-ba44-a0cb891cd52f",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.samsung.com"
+      }
+    },
+    {
+      "tag": "🏳[www.v2nodes.com] trojan- #1",
+      "server": "66.163.118.203",
+      "server_port": 443,
+      "type": "trojan",
+      "password": "0ab6c98dae3b48e8b9c4a776b6c9c19a",
+      "tls": {
+        "enabled": true,
+        "server_name": "66.163.118.203"
+      }
+    },
+    {
+      "tag": "🇩🇪[www.v2nodes.com] vless-DE-1... #2",
+      "server": "185.125.50.21",
+      "server_port": 2053,
+      "type": "vless",
+      "uuid": "fbe22815-0718-4eae-816f-e91c67d15b54",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "185.125.50.21"
+      }
+    },
+    {
+      "tag": "🇫🇷[www.v2nodes.com] ss-FR-1615... #2",
+      "server": "167.17.64.175",
+      "server_port": 19999,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "塞舌尔+V2CROSS.COM",
+      "server": "196.240.125.12",
+      "server_port": 8443,
+      "type": "vless",
+      "uuid": "f121ffc8-f6dc-4728-a871-a05e3f9cf8c5",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "api-v2-6b09ce88.vmagnum.win"
+      }
+    },
+    {
+      "tag": "🇳🇴[www.v2nodes.com] ss-NO-1220...",
+      "server": "185.213.23.63",
+      "server_port": 990,
+      "type": "shadowsocks",
+      "method": "chacha20-ietf-poly1305",
+      "password": "ARgvGZywA+gacgGV26Bvmu05+wZmRW/j+AdU+Z8Bt44="
+    },
+    {
+      "tag": "🇦🇹[www.v2nodes.com] ss-AT-1614...",
+      "server": "152.53.1.57",
+      "server_port": 8388,
+      "type": "shadowsocks",
+      "method": "chacha20-ietf-poly1305",
+      "password": "AdawffFMHymlasRb0VOP3HFf7sTG5sJx"
+    },
+    {
+      "tag": "🇫🇷[www.v2nodes.com] vless-FR-1... #3",
+      "server": "152.228.139.33",
+      "server_port": 35108,
+      "type": "vless",
+      "uuid": "81dc0b61-f9fe-4ad6-8b4e-b8c067b73712",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.nvidia.com"
+      }
+    },
+    {
+      "tag": "🇪🇸[www.v2nodes.com] trojan-ES-... #3",
+      "server": "66.163.118.244",
+      "server_port": 443,
+      "type": "trojan",
+      "password": "0ab6c98dae3b48e8b9c4a776b6c9c19a",
+      "tls": {
+        "enabled": true,
+        "server_name": "66.163.118.244"
+      }
+    },
+    {
+      "tag": "🇰🇷[www.v2nodes.com] vless-KR-1... #1",
+      "server": "152.69.226.63",
+      "server_port": 25555,
+      "type": "vless",
+      "uuid": "27c5483f-17f4-48ae-9a04-def53d88440d",
+      "flow": "",
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "152.69.226.63"
+        }
+      }
+    },
+    {
+      "tag": "🇳🇱[www.v2nodes.com] ss-NL-1452... #3",
+      "server": "82.38.31.203",
+      "server_port": 8080,
+      "type": "shadowsocks",
+      "method": "chacha20-ietf-poly1305",
+      "password": "k1dBOmOB4oqi7Ump37a1bQ"
+    },
+    {
+      "tag": "意大利|@ripaojiedian",
+      "server": "202.50.253.63",
+      "server_port": 19999,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇮🇹 意大利 | ITA #2",
+      "server": "202.50.253.45",
+      "server_port": 19999,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇸🇪[www.v2nodes.com] vless-SE-1... #1",
+      "server": "138.124.86.230",
+      "server_port": 48115,
+      "type": "vless",
+      "uuid": "b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "138-124-86-230.sslip.io"
+      }
+    },
+    {
+      "tag": "🇮🇹 意大利 | ITA #3",
+      "server": "202.50.253.54",
+      "server_port": 19999,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇳🇱[www.v2nodes.com] ss-NL-1564...",
+      "server": "82.38.31.46",
+      "server_port": 8080,
+      "type": "shadowsocks",
+      "method": "chacha20-ietf-poly1305",
+      "password": "oZIoA69Q8yhcQV8ka3Pa3A"
+    },
+    {
+      "tag": "🏳[www.v2nodes.com] vless- #1",
+      "server": "45.90.59.15",
+      "server_port": 443,
+      "type": "vless",
+      "uuid": "3950b45e-740d-4dca-ac95-505ec8534592",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.cloudflare.com"
+      }
+    },
+    {
+      "tag": "🇬🇧[www.v2nodes.com] vless-GB-1...",
+      "server": "82.152.18.32",
+      "server_port": 443,
+      "type": "vless",
+      "uuid": "a61ce788-6cfe-4bbe-9f81-155ea8fa8e16",
+      "flow": "",
+      "tls": {
+        "enabled": true,
+        "server_name": "diyichongdi.us.ci"
+      }
+    },
+    {
+      "tag": "新西兰+V2CROSS.COM",
+      "server": "202.50.253.81",
+      "server_port": 19999,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "新西兰+V2CROSS.COM",
+      "server": "202.50.253.90",
+      "server_port": 19999,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇮🇹 意大利 | ITA #6",
+      "server": "202.50.253.27",
+      "server_port": 19999,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇨🇭[www.v2nodes.com] trojan-CH-... #2",
+      "server": "208.69.78.33",
+      "server_port": 443,
+      "type": "trojan",
+      "password": "0ab6c98dae3b48e8b9c4a776b6c9c19a",
+      "tls": {
+        "enabled": true,
+        "server_name": "courses.yourultimateprofessionalcareerhub.com"
+      }
+    },
+    {
+      "tag": "🇮🇹IT_3|1.6MB/s",
+      "server": "202.50.253.72",
+      "server_port": 19999,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇮🇹 意大利 | ITA #5",
+      "server": "202.50.253.99",
+      "server_port": 19999,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇮🇹 意大利 | ITA #1",
+      "server": "202.50.253.18",
+      "server_port": 19999,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇮🇹 意大利 | ITA #3",
+      "server": "202.50.253.36",
+      "server_port": 19999,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
+    },
+    {
+      "tag": "🇸🇪 瑞典 | SWE #1",
+      "server": "2.26.124.209",
+      "server_port": 443,
+      "type": "vless",
+      "uuid": "848951d4-c5a5-484c-897d-d777929bcdc2",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "gateway.icloud.com"
+      }
+    },
+    {
+      "tag": "🇸🇪[www.v2nodes.com] ss-SE-1615...",
+      "server": "138.199.55.243",
+      "server_port": 19999,
+      "type": "shadowsocks",
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4="
     }
   ],
-  "updated": "2026-11-28T08:15:41.298166",
+  "updated": "2026-11-29T07:50:03.390683",
   "count": 100
 }

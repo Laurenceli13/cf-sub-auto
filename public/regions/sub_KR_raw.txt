@@ -1,5 +1,7 @@
-hysteria2://7e68e32f-8015-4f37-9082-70e8b0b58043@3.38.208.216:443?insecure=1&sni=www.bing.com#%F0%9F%87%B0%F0%9F%87%B7%20%E9%9F%A9%E5%9B%BD%20%7C%20KOR%20%231
-hysteria2://7e68e32f-8015-4f37-9082-70e8b0b58043@3.38.208.216:443?insecure=1&sni=www.bing.com#%F0%9F%87%B0%F0%9F%87%B7KR-%F0%9F%9A%80%40VPNine1
+hysteria2://7e68e32f-8015-4f37-9082-70e8b0b58043@3.38.117.53:443?insecure=1&sni=www.bing.com#%F0%9F%87%B0%F0%9F%87%B7%20%E9%9F%A9%E5%9B%BD%20%7C%20KOR%20%231
+hysteria2://7e68e32f-8015-4f37-9082-70e8b0b58043@3.38.117.53:443?insecure=1&sni=www.bing.com#%F0%9F%87%B0%F0%9F%87%B7KR-%F0%9F%9A%80%40VPNine1
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTo3ZTY4ZTMyZi04MDE1LTRmMzctOTA4Mi03MGU4YjBiNTgwNDM=@3.38.117.53:8443#%F0%9F%87%B0%F0%9F%87%B7%20%E9%9F%A9%E5%9B%BD%20%7C%20KOR%20%232
 ss://YWVzLTI1Ni1nY206cXBvd2lfdmlwX3R1bm5lbF8yMDI2X3NlY3VyZQ==@211.233.33.228:8388#%F0%9F%87%B0%F0%9F%87%B7%5Bwww.v2nodes.com%5D%20ss-KR-1624...
 vless://27c5483f-17f4-48ae-9a04-def53d88440d@152.69.226.63:25555?type=ws&path=/#%F0%9F%87%B0%F0%9F%87%B7%5Bwww.v2nodes.com%5D%20vless-KR-1...%20%231
+vless://7e68e32f-8015-4f37-9082-70e8b0b58043@3.38.117.53:443?sni=heimlab.kr&flow=xtls-rprx-vision&fp=chrome&security=tls#%F0%9F%87%B0%F0%9F%87%B7%20%E9%9F%A9%E5%9B%BD%20%7C%20KOR%20%233
 vless://db906786-8c49-4b17-9182-cea680ef954d@krd.80782636.xyz:443?sni=krd.80782636.xyz&type=ws&host=krd.80782636.xyz&path=/kw7x2mq9fp=chrome&security=tls#%F0%9F%87%B0%F0%9F%87%B7%5Bwww.v2nodes.com%5D%20vless-KR-1...
