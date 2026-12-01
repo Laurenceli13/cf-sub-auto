@@ -1,2 +1,4 @@
 vless://591e7de6-f2dd-4ff9-ae21-8e00d5affa2a@147.93.171.8:8443?sni=147-93-171-8.sslip.io&alpn=http/1.1&type=ws&host=147-93-171-8.sslip.io&path=/vpn-livefp=firefox&security=tls#%F0%9F%87%AE%F0%9F%87%B3%5Bwww.v2nodes.com%5D%20vless-IN-1...
 vless://68512eac-cd53-4de3-8d1e-08f6e04af1a9@13.140.56.100:14430?type=ws&host=13.140.56.100&path=/vless#%F0%9F%87%AE%F0%9F%87%B3%5Bwww.v2nodes.com%5D%20vless-IN-1...%20%231
+vless://e3b4183a-a631-4afa-ba34-e092ed662b6c@india.fastdbn.com:8443?sni=ftp.debian.org&type=grpc&serviceName=&fp=qq&security=tls#%F0%9F%87%AE%F0%9F%87%B3%20%E5%8D%B0%E5%BA%A6%20%7C%20IND%20%231
+vless://e3b4183a-a631-4afa-ba34-e092ed662b6c@india.fastdbn.com:8443?sni=ftp.debian.org&type=grpc&serviceName=ftp.debian.org&fp=qq&security=tls#%F0%9F%87%AE%F0%9F%87%B3%20%E5%8D%B0%E5%BA%A6%20%7C%20IND
