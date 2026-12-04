@@ -1,2 +1,1 @@
-vless://d235ad20-8f30-441e-871e-ee2695e4c430@vl-x1.qz10086.top:38006?sni=www.apple.com&flow=xtls-rprx-vision-udp443&fp=firefox&security=tls#%F0%9F%87%B9%F0%9F%87%BCTW_2%7C3.2MB/s
 vless://ead3595f-4020-4e76-a3ec-c248e1a2f2f7@free.fugui.lol:47396?allowInsecure=0&sni=swdist.apple.com&flow=xtls-rprx-vision-udp443&fp=chrome&security=tls#TW_speednode_0026
