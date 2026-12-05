@@ -1,6 +1,5 @@
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@138.199.55.243:19999#%F0%9F%87%B8%F0%9F%87%AA%5Bwww.v2nodes.com%5D%20ss-SE-1615...
-vless://2d0e52a0-2600-46a2-9b98-14ac868ce341@6d0d3ct.se1.h1clayd.click:443?sni=6d0d3ct.se1.h1clayd.click&fp=firefox&security=tls#%F0%9F%87%B8%F0%9F%87%AASE_1%7C1.2MB/s
-vless://2d0e52a0-2600-46a2-9b98-14ac868ce341@6d0d3ct.se1.h1clayd.click:443?sni=6d0d3ct.se1.h1clayd.click&fp=firefox&security=tls#%F0%9F%87%B8%F0%9F%87%AASE_2%7C1.0MB/s
+vless://2d0e52a0-2600-46a2-9b98-14ac868ce341@196.196.148.227:443?allowInsecure=0&sni=6d0d3ct.se5.h1clayd.shop&fp=firefox&security=tls#%F0%9F%87%B8%F0%9F%87%AASE_1%7C1.1MB/s
+vless://2d0e52a0-2600-46a2-9b98-14ac868ce341@6d0d3ct.se5.h1clayd.shop:443?sni=6d0d3ct.se5.h1clayd.shop&fp=firefox&security=tls#%F0%9F%87%B8%F0%9F%87%AA%20%E7%91%9E%E5%85%B8%20%7C%20SWE%20%231
 vless://80de563a-cac8-40ea-8cb0-4cb082dd92f9@5.178.109.174:14430?type=ws&host=5.178.109.174&path=/vless#%F0%9F%87%B8%F0%9F%87%AA%5Bwww.v2nodes.com%5D%20vless-SE-1...%20%231
 vless://b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b@138.124.86.230:48115?sni=138-124-86-230.sslip.io&type=grpc&serviceName=138-124-86-230-sslip-io&fp=firefox&security=tls#%F0%9F%87%B8%F0%9F%87%AA%5Bwww.v2nodes.com%5D%20vless-SE-1...
-vless://fb721937-6284-4892-9cbd-c3ba2cb66b4a@141.133.207.67:2083?sni=141-133-207-67.sslip.io&fp=edge&security=tls#%F0%9F%87%B8%F0%9F%87%AASE_2%7C2.7MB/s
