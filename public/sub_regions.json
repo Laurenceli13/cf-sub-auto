@@ -1,13 +1,18 @@
 {
-  "updated": "2026-12-05T08:13:27Z",
+  "updated": "2026-12-06T07:58:32Z",
   "total_nodes": 100,
-  "v2ray_nodes": 96,
-  "hysteria_nodes": 4,
+  "v2ray_nodes": 93,
+  "hysteria_nodes": 7,
   "regions": {
     "OTHER": {
       "name": "其他",
       "emoji": "🌐",
       "count": 99
+    },
+    "US": {
+      "name": "美国",
+      "emoji": "🇺🇸",
+      "count": 0
     },
     "DE": {
       "name": "德国",
@@ -24,24 +29,9 @@
       "emoji": "🇸🇬",
       "count": 0
     },
-    "US": {
-      "name": "美国",
-      "emoji": "🇺🇸",
-      "count": 0
-    },
-    "IT": {
-      "name": "意大利",
-      "emoji": "🇮🇹",
-      "count": 0
-    },
     "GB": {
       "name": "英国",
       "emoji": "🇬🇧",
-      "count": 0
-    },
-    "CA": {
-      "name": "加拿大",
-      "emoji": "🇨🇦",
       "count": 0
     },
     "FR": {
@@ -54,19 +44,14 @@
       "emoji": "🇵🇱",
       "count": 0
     },
-    "JP": {
-      "name": "日本",
-      "emoji": "🇯🇵",
+    "IT": {
+      "name": "意大利",
+      "emoji": "🇮🇹",
       "count": 0
     },
-    "RU": {
-      "name": "俄罗斯",
-      "emoji": "🇷🇺",
-      "count": 0
-    },
-    "ES": {
-      "name": "西班牙",
-      "emoji": "🇪🇸",
+    "CA": {
+      "name": "加拿大",
+      "emoji": "🇨🇦",
       "count": 0
     },
     "SE": {
@@ -79,14 +64,24 @@
       "emoji": "🇰🇷",
       "count": 0
     },
+    "FI": {
+      "name": "芬兰",
+      "emoji": "🇫🇮",
+      "count": 0
+    },
     "HK": {
       "name": "香港",
       "emoji": "🇭🇰",
       "count": 0
     },
-    "FI": {
-      "name": "芬兰",
-      "emoji": "🇫🇮",
+    "TW": {
+      "name": "台湾",
+      "emoji": "🇹🇼",
+      "count": 0
+    },
+    "JP": {
+      "name": "日本",
+      "emoji": "🇯🇵",
       "count": 0
     },
     "CH": {
@@ -94,19 +89,24 @@
       "emoji": "🇨🇭",
       "count": 0
     },
+    "RU": {
+      "name": "俄罗斯",
+      "emoji": "🇷🇺",
+      "count": 0
+    },
     "MY": {
       "name": "马来西亚",
       "emoji": "🇲🇾",
       "count": 0
     },
+    "ES": {
+      "name": "西班牙",
+      "emoji": "🇪🇸",
+      "count": 0
+    },
     "AT": {
       "name": "奥地利",
       "emoji": "🇦🇹",
-      "count": 0
-    },
-    "NZ": {
-      "name": "新西兰",
-      "emoji": "🇳🇿",
       "count": 0
     },
     "ZA": {
@@ -124,19 +124,24 @@
       "emoji": "🇮🇳",
       "count": 0
     },
-    "TW": {
-      "name": "台湾",
-      "emoji": "🇹🇼",
-      "count": 0
-    },
     "VN": {
       "name": "越南",
       "emoji": "🇻🇳",
       "count": 0
     },
-    "CL": {
-      "name": "智利",
-      "emoji": "🇨🇱",
+    "IL": {
+      "name": "以色列",
+      "emoji": "🇮🇱",
+      "count": 0
+    },
+    "NZ": {
+      "name": "新西兰",
+      "emoji": "🇳🇿",
+      "count": 0
+    },
+    "TH": {
+      "name": "泰国",
+      "emoji": "🇹🇭",
       "count": 0
     }
   }

@@ -1,6 +1,4 @@
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpWVmxBZmY3N0NuQVU0M0FvYzVqMTVZ@90.156.203.62:5112#%F0%9F%87%B7%F0%9F%87%BA%5Bwww.v2nodes.com%5D%20ss-RU-1163...
-vless://3f053e97-3329-459c-bf20-d8c74ca7d03a@95.81.123.150:8443?sni=make-academy.ru&fp=firefox&security=tls#%F0%9F%87%B7%F0%9F%87%BA%20%E4%BF%84%E7%BD%97%E6%96%AF%20%7C%20RUS%20%233
-vless://778ffef3-33ca-459f-90f7-c991efdb7f7d@188.225.25.35:443?sni=ruru.formulacloud.top&alpn=h2%2Chttp/1.1&fp=firefox&security=tls#%F0%9F%87%B7%F0%9F%87%BA%20%E4%BF%84%E7%BD%97%E6%96%AF%20%7C%20RUS%20%231
-vless://9a14a0b0-fe92-4d5e-aeb6-2367c8440207@ru1.meowcat.me:443?sni=ru1.meowcat.me&alpn=h2&fp=chrome&security=tls#%F0%9F%87%B7%F0%9F%87%BA%20%E4%BF%84%E7%BD%97%E6%96%AF%20%7C%20RUS%20%232
-vless://c90395e6-2140-47ad-a54d-9b166729d3ef@xssite.webredirect.org:443?sni=xssite.webredirect.org&type=grpc&serviceName=grpc-ru&fp=random&security=tls#%F0%9F%87%B7%F0%9F%87%BA%5Bwww.v2nodes.com%5D%20vless-RU-1...%20%231
-vless://db80088c-32a1-4cb8-a907-0f3cb7844152@ru1.japancase.site:443?sni=ru1.japancase.site&flow=xtls-rprx-vision&fp=edge&security=tls#%F0%9F%87%B7%F0%9F%87%BA%5Bwww.v2nodes.com%5D%20vless-RU-1...
+vless://9a14a0b0-fe92-4d5e-aeb6-2367c8440207@ru1.meowcat.me:443?sni=ru1.meowcat.me&alpn=h2&fp=chrome&security=tls#%F0%9F%87%B7%F0%9F%87%BA%20%E4%BF%84%E7%BD%97%E6%96%AF%20%7C%20RUS%20%231
+vless://9a14a0b0-fe92-4d5e-aeb6-2367c8440207@ru1.meowcat.me:443?sni=ru1.meowcat.me&fp=chrome&security=tls#%F0%9F%87%B7%F0%9F%87%BARU_1%7C1.4MB/s
+vless://c90395e6-2140-47ad-a54d-9b166729d3ef@xssite.webredirect.org:443?sni=xssite.webredirect.org&type=grpc&serviceName=grpc-ru&fp=random&security=tls#%F0%9F%87%B7%F0%9F%87%BA%5Bwww.v2nodes.com%5D%20vless-RU-1...
