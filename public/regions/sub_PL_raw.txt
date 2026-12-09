@@ -1,4 +1,2 @@
-hysteria2://tg_7011805559_kochkodevocka_ix3@194.35.226.195:443?insecure=1&sni=network-pl.cpay.life&obfs=salamander&obfs-password=JQEfcJzsnKjSTzXkHTCGpO7Uv7byudo0#%F0%9F%87%B5%F0%9F%87%B17%40exclavevpn
-vless://95647d85-c055-4c04-93a2-25ebf46be05b@777.gosru.com:443?security=tls&type=xhttp&path=%2Fstable-in-443%2F&host=777.gosru.com&packetEncoding=xudp&alpn=h2&sni=777.gosru.com&fp=firefox&mode=stream-one&extra=%7B%22xPaddingBytes%22%3A%2264-256%22%2C%22scMaxEachPostBytes%22%3A1000000%7D&encryption=none#%F0%9F%87%B5%F0%9F%87%B1PL_1%7C1.2MB%2Fs
-vless://95647d85-c055-4c04-93a2-25ebf46be05b@777.gosru.com:443?sni=777.gosru.com&alpn=h2&fp=firefox&security=tls#%F0%9F%87%B5%F0%9F%87%B1PL_1%7C1.2MB/s
-vless://95647d85-c055-4c04-93a2-25ebf46be05b@777.gosru.com:443?sni=777.gosru.com&alpn=h2&fp=firefox&security=tls#%F0%9F%87%B5%F0%9F%87%B1PL_1%7C1.8MB/s
+vless://3d0ae1b0-0baf-49f7-b616-1e22cde6f2ec@151.245.92.73:443?sni=mama542.baklajann.ru&fp=chrome&security=tls#%F0%9F%87%B5%F0%9F%87%B1%20%E6%B3%A2%E5%85%B0%20%7C%20POL%20%231
+vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@45.92.143.22:443?sni=95e489t.pl17.hopnode.icu&fp=chrome&security=tls#%F0%9F%87%B5%F0%9F%87%B1%20%E6%B3%A2%E5%85%B0%20%7C%20POL%20%232

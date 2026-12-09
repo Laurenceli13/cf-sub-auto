@@ -1,7 +1,4 @@
-hysteria2://ed27e986-9002-4e0a-aa2a-4e278afa4ebc@84.32.54.215:443?insecure=0&obfs=&obfs-password=&security=tls&sni=hy-us-102-154.w-mebel.pro#%E7%AB%8B%E9%99%B6%E5%AE%9B+V2CROSS.COM
-hysteria2://fdffdc6d-5e23-4e7f-9158-45f7a691a1ca@31.59.157.71:443?sni=backup.medic-ml.ru#%F0%9F%95%B9%EF%B8%8F12%40oneclickvpnkeys
-hysteria2://9acefc01-f649-42f8-a09e-9d62414f140b@146.103.102.187:443?sni=docs.blog-forme.ru#%F0%9F%95%B9%EF%B8%8F31%40oneclickvpnkeys
-hysteria2://fdffdc6d-5e23-4e7f-9158-45f7a691a1ca@78.17.215.224:443?sni=ecg.medic-ml.ru#%F0%9F%95%B9%EF%B8%8F7%40oneclickvpnkeys
-hysteria2://cf4bb54a-7b88-4edf-962b-8068c7ecfffa@31.58.118.183:443?sni=dc1.evilnet.lat#%F0%9F%9A%B911%40oneclickvpnkeys
-hysteria2://Telegram@179.61.138.145:443?insecure=1&sni=de2.jey.cc.cd&obfs=salamander&obfs-password=Telegram@vpnjey#Telegram%40vpnjey%20%231
-hysteria2://96c05d38-f509-4968-8970-4a11918983ec@177.3.221.167:443?sni=de-reserv.alderfield.apruxdomain.xyz#%F0%9F%9A%B937%40oneclickvpnkeys
+hysteria2://2c11e026-9a44-47f4-9232-712c7a5288ce@179.254.186.152:8443?insecure=1&sni=portal-702s5.tokmods.top&obfs=salamander&obfs-password=QDubtywIPbBBrO05cbzysuqjcsQf66JE#%F0%9F%87%BA%F0%9F%87%B8%20%E7%BE%8E%E5%9B%BD%20%7C%20USA%206
+hysteria2://409d337a-0b96-44a4-a034-ff0febbbd2a5@45.139.196.59:443?sni=proxy.oneokser.com#%F0%9F%AA%945%40oneclickvpnkeys
+hysteria2://409d337a-0b96-44a4-a034-ff0febbbd2a5@45.139.196.56:443?sni=edge1.oneokser.com#%F0%9F%AA%943%40oneclickvpnkeys
+hysteria2://409d337a-0b96-44a4-a034-ff0febbbd2a5@45.139.196.60:443?sni=cache.oneokser.com#%F0%9F%AA%947%40oneclickvpnkeys

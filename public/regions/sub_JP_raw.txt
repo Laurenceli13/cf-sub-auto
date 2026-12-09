@@ -1,12 +1,4 @@
 ss://YWVzLTI1Ni1nY206M2VPRmVOc3NkZTdQWVlNdg==@84.247.155.196:80#%F0%9F%87%AF%F0%9F%87%B5%5Bwww.v2nodes.com%5D%20ss-JP-1544...
 ss://YWVzLTI1Ni1nY206MTIzNDU2@47.245.40.193:5555#%F0%9F%87%AF%F0%9F%87%B5%5Bwww.v2nodes.com%5D%20ss-JP-1624...
-vless://4e4f1f70-5e56-4a76-bb9d-db087f4690c4@172.64.152.19:443?sni=jp3.yohototo.top&type=ws&host=jp3.yohototo.top&path=/tyxywsfp=unsafe&security=tls#%F0%9F%87%AF%F0%9F%87%B5%5Bwww.v2nodes.com%5D%20vless-JP-1...
-vless://5e90a83d-4082-42c1-abcf-bd5f06dee084@103.201.130.31:443?sni=8t.de5.net&type=ws&host=8t.de5.net&path=/5e90a83d-4082-42c1-abcf-bd5f06dee084?ed=2048fp=chrome&security=tls#%F0%9F%87%AF%F0%9F%87%B5%20%E6%97%A5%E6%9C%AC%20%7C%20JPN%20%236
-vless://5e90a83d-4082-42c1-abcf-bd5f06dee084@167.179.119.229:443?sni=8t.de5.net&type=ws&host=8t.de5.net&path=/5e90a83d-4082-42c1-abcf-bd5f06dee084?ed=2048fp=chrome&security=tls#%F0%9F%87%AF%F0%9F%87%B5%20%E6%97%A5%E6%9C%AC%20%7C%20JPN%20%231
-vless://5e90a83d-4082-42c1-abcf-bd5f06dee084@23.27.169.220:443?sni=8t.de5.net&type=ws&host=8t.de5.net&path=/5e90a83d-4082-42c1-abcf-bd5f06dee084?ed=2048fp=chrome&security=tls#%F0%9F%87%AF%F0%9F%87%B5%20%E6%97%A5%E6%9C%AC%20%7C%20JPN%20%237
-vless://5e90a83d-4082-42c1-abcf-bd5f06dee084@43.170.8.95:443?sni=8t.de5.net&type=ws&host=8t.de5.net&path=/5e90a83d-4082-42c1-abcf-bd5f06dee084?ed=2048fp=chrome&security=tls#%F0%9F%87%AF%F0%9F%87%B5%20%E6%97%A5%E6%9C%AC%20%7C%20JPN%20%233
-vless://9e6de9ae-8c01-403b-a4eb-0ce846d3734c@156.231.115.17:8443?sni=6t.us.ci&type=ws&host=6t.us.ci&path=/9e6de9ae-8c01-403b-a4eb-0ce846d3734c?ed=2048fp=chrome&security=tls#%F0%9F%87%AF%F0%9F%87%B5%20%E6%97%A5%E6%9C%AC%20%7C%20JPN%20%235
-vless://9e6de9ae-8c01-403b-a4eb-0ce846d3734c@64.176.38.23:2083?sni=6t.us.ci&type=ws&host=6t.us.ci&path=/9e6de9ae-8c01-403b-a4eb-0ce846d3734c?ed=2048fp=chrome&security=tls#%F0%9F%87%AF%F0%9F%87%B5%20%E6%97%A5%E6%9C%AC%20%7C%20JPN%20%234
-vless://b789f9f2-4c24-49f5-8c8d-d023b8777f3f@52.197.247.0:443?allowInsecure=1&sni=senflarelink-node-4ov84o.pages.dev&type=ws&host=senflarelink-node-4ov84o.pages.dev&path=/flow=&fp=chrome&security=tls#%E6%97%A5%E6%9C%AC%7C%40ripaojiedian
-vless://e9506a45-7e61-4a60-8a58-24023180b6fd@free.fugui.lol:24519?sni=swdist.apple.com&flow=xtls-rprx-vision-udp443&fp=ios&security=tls#%F0%9F%87%AF%F0%9F%87%B5JP_1%7C1.3MB/s
-vless://f0c9d84f-f740-4652-9ebb-d9dcca00c69f@23.175.24.62:443?sni=www.apple.com&flow=xtls-rprx-vision&fp=safari&security=tls#%F0%9F%87%AF%F0%9F%87%B5%20%E6%97%A5%E6%9C%AC%20%7C%20JPN%20%232
+trojan://jdKAsg6qEbypIQ7JZv6QAGXZ@starlink-jp1.1card.cc:443?allowInsecure=1&sni=www.cloudflare.com#%F0%9F%87%AF%F0%9F%87%B5%20%E6%97%A5%E6%9C%AC%20%7C%20JPN%20%231
+vless://53427844-5ef5-4030-abbf-ec359c61e81d@45.76.100.165:443?allowInsecure=1&sni=itunes.apple.com&type=ws&host=itunes.apple.com&path=/wsflow=&fp=chrome&security=tls#%E6%97%A5%E6%9C%AC%7C%40ripaojiedian
