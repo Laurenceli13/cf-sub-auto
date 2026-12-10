@@ -1,4 +1,13 @@
+hysteria2://224KGDpajJ8B4SYqxtC-lfh2@starlink-fjp2.1card.cc:443?insecure=1&sni=www.cloudflare.com#%F0%9F%87%AF%F0%9F%87%B5%20%E6%97%A5%E6%9C%AC%20%7C%20JPN%20%232
+hysteria2://224KGDpajJ8B4SYqxtC-lfh2@starlink-fjp5.1card.cc:443?insecure=1&sni=www.cloudflare.com#%F0%9F%87%AF%F0%9F%87%B5%20%E6%97%A5%E6%9C%AC%20%7C%20JPN%20%236
+hysteria2://MxVP5vREzh_ugO-cdR8F7udW@starlink-fjp5.1card.cc:443?insecure=1&sni=www.cloudflare.com#%F0%9F%87%AF%F0%9F%87%B5%20%E6%97%A5%E6%9C%AC%20%7C%20JPN%20%237
+hysteria2://a2iewLmdr9DyvEkdvTFpPNBP@starlink-fjp2.1card.cc:443?insecure=1&sni=www.cloudflare.com#%F0%9F%87%AF%F0%9F%87%B5%20%E6%97%A5%E6%9C%AC%20%7C%20JPN%20%233
+hysteria2://a2iewLmdr9DyvEkdvTFpPNBP@starlink-fjp6.1card.cc:443?insecure=1&sni=www.cloudflare.com#%F0%9F%87%AF%F0%9F%87%B5%20%E6%97%A5%E6%9C%AC%20%7C%20JPN%20%231
+hysteria2://fozIZtH5Plx3_baKO2REFvHq@starlink-fjp4.1card.cc:443?insecure=1&sni=www.cloudflare.com#%F0%9F%87%AF%F0%9F%87%B5%20%E6%97%A5%E6%9C%AC%20%7C%20JPN%20%234
+hysteria2://n1COk2K1Imo1pf3rIGqxPl7R@starlink-fjp1.1card.cc:443?insecure=1&sni=www.cloudflare.com#%F0%9F%87%AF%F0%9F%87%B5%20%E6%97%A5%E6%9C%AC%20%7C%20JPN%20%238
+hysteria2://xtEhO9PxYujukjjVhHgsPhc7@starlink-fjp8.1card.cc:443?insecure=1&sni=www.cloudflare.com#%F0%9F%87%AF%F0%9F%87%B5%20%E6%97%A5%E6%9C%AC%20%7C%20JPN%20%235
 ss://YWVzLTI1Ni1nY206M2VPRmVOc3NkZTdQWVlNdg==@84.247.155.196:80#%F0%9F%87%AF%F0%9F%87%B5%5Bwww.v2nodes.com%5D%20ss-JP-1544...
 ss://YWVzLTI1Ni1nY206MTIzNDU2@47.245.40.193:5555#%F0%9F%87%AF%F0%9F%87%B5%5Bwww.v2nodes.com%5D%20ss-JP-1624...
-trojan://jdKAsg6qEbypIQ7JZv6QAGXZ@starlink-jp1.1card.cc:443?allowInsecure=1&sni=www.cloudflare.com#%F0%9F%87%AF%F0%9F%87%B5%20%E6%97%A5%E6%9C%AC%20%7C%20JPN%20%231
+vless://5156b999-b946-4d6f-a17f-91df2d1101dc@aws-hk.nekocloud.pw:54321?sni=download-porter.hoyoverse.com&flow=xtls-rprx-vision&fp=ios&security=tls#%F0%9F%87%AF%F0%9F%87%B5%20%E6%97%A5%E6%9C%AC%20%7C%20JPN%20%231
 vless://53427844-5ef5-4030-abbf-ec359c61e81d@45.76.100.165:443?allowInsecure=1&sni=itunes.apple.com&type=ws&host=itunes.apple.com&path=/wsflow=&fp=chrome&security=tls#%E6%97%A5%E6%9C%AC%7C%40ripaojiedian
+vless://ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d@172.64.229.177:2083?sni=1-5l3.pages.dev&type=ws&host=1-5l3.pages.dev&path=/fp=chrome&security=tls#%F0%9F%87%AF%F0%9F%87%B5JP_1%7C1.1MB/s

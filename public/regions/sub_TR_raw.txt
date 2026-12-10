@@ -1,1 +1,2 @@
-vless://3e45751e-f658-4de4-a2da-66a2f0f18cee@tr.subscriptionservice.ir:8443?#%F0%9F%87%B9%F0%9F%87%B7%20%E5%9C%9F%E8%80%B3%E5%85%B6%20%7C%20TUR%20%231
+hysteria2://0456b119-77f5-4262-9220-a4ce928de66a@sin1.nihaoschool.space:443?insecure=0&sni=sin1.nihaoschool.space&obfs=&obfs-password=#%F0%9F%87%B9%F0%9F%87%B7TR_1%7C3.2MB/s
+vless://45e66283-51ea-4184-8104-bef27b73b989@6eceedt.tr2.safetunn.shop:443?sni=6eceedt.tr2.safetunn.shop&flow=xtls-rprx-vision-udp443&fp=firefox&security=tls#%F0%9F%87%B9%F0%9F%87%B7TR_2%7C1011KB/s
