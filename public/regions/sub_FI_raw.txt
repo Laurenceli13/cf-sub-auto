@@ -1,8 +1,2 @@
 ss://YWVzLTI1Ni1nY206RGdNeXdYS3FvakhYZXVYWThoT0phWUdQRmNqd2VDSUplRDVjZGcvY1VVWT0=@213.176.92.148:40647#%F0%9F%87%AB%F0%9F%87%AE%5Bwww.v2nodes.com%5D%20ss-FI-1621...
 vless://53a44f0c-a480-4042-802c-92e796ed77c9@storage-finland.peregrine-sub.net:25353?sni=storage-finland.peregrine-sub.net&flow=xtls-rprx-vision&fp=chrome&security=tls#%F0%9F%87%AB%F0%9F%87%AE%5Bwww.v2nodes.com%5D%20vless-FI-1...
-vless://6b6348fa-990e-4911-ae5d-69e8341ab831@185.223.57.105:443?sni=b7fc52g.fi16.safetunn.shop&type=grpc&serviceName=a27238d690f1&fp=firefox&security=tls#%F0%9F%87%AB%F0%9F%87%AEFI_1%7C1.0MB/s
-vless://92be0508-c375-42d1-a2ed-717ac362fd73@185.223.57.105:443?sni=b7fc52g.fi16.safetunn.shop&type=grpc&serviceName=a27238d690f1&fp=firefox&security=tls#%F0%9F%87%AB%F0%9F%87%AEFI_6%7C1.1MB/s
-vless://f8d52ece-fad4-478d-875d-df6eed3befa7@r7.pythonmakemigreat.wiki:8443?sni=cdn.study.golangwikito.cfd&fp=edge&security=tls#%F0%9F%87%AB%F0%9F%87%AEFI_2%7C2.9MB/s
-vless://f8d52ece-fad4-478d-875d-df6eed3befa7@r8.pythonmakemigreat.wiki:443?sni=cdn.study.golangwikito.cfd&fp=firefox&security=tls#%F0%9F%87%AB%F0%9F%87%AEFI_3%7C2.0MB/s
-vless://f8d52ece-fad4-478d-875d-df6eed3befa7@r8.pythonmakemigreat.wiki:8443?sni=cdn.study.golangwikito.cfd&fp=safari&security=tls#%F0%9F%87%AB%F0%9F%87%AEFI_5%7C1.6MB/s
-vless://f8d52ece-fad4-478d-875d-df6eed3befa7@r9.pythonmakemigreat.wiki:8443?sni=stream.study.golangwikito.cfd&fp=safari&security=tls#%F0%9F%87%AB%F0%9F%87%AEFI_4%7C2.2MB/s
