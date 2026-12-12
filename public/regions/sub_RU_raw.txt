@@ -1,5 +1,4 @@
-hysteria2://41edb44c8e@103.88.243.142:11592?insecure=1&sni=srv-17e124.21freedom.net#%F0%9F%87%B7%F0%9F%87%BA%20%E4%BF%84%E7%BD%97%E6%96%AF%20%7C%20RUS%20%232
 hysteria2://41edb44c8e@103.88.243.142:11592?insecure=1&sni=srv-17e124.21freedom.net#%F0%9F%87%B7%F0%9F%87%BARU_1%7C3.2MB%2Fs
+hysteria2://41edb44c8e@103.88.243.142:11592?insecure=1&sni=srv-17e124.21freedom.net#%F0%9F%87%B7%F0%9F%87%BARU_1%7C3.2MB/s
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpWVmxBZmY3N0NuQVU0M0FvYzVqMTVZ@90.156.203.62:5112#%F0%9F%87%B7%F0%9F%87%BA%5Bwww.v2nodes.com%5D%20ss-RU-1163...
 vless://db80088c-32a1-4cb8-a907-0f3cb7844152@ru1.japancase.site:443?sni=ru1.japancase.site&flow=xtls-rprx-vision&fp=edge&security=tls#%F0%9F%87%B7%F0%9F%87%BA%5Bwww.v2nodes.com%5D%20vless-RU-1...
-vless://e91a08fa-f796-45e9-a55d-a9c814ccb556@185.231.204.17:443?sni=luka.roytg.com&flow=xtls-rprx-vision&fp=randomized&security=tls#%F0%9F%87%B7%F0%9F%87%BA%20%E4%BF%84%E7%BD%97%E6%96%AF%20%7C%20RUS%20%231
