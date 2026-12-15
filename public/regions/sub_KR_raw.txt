@@ -1,8 +1,8 @@
-hysteria2://7e68e32f-8015-4f37-9082-70e8b0b58043@43.202.3.34:443?insecure=1&sni=www.bing.com#%F0%9F%87%B0%F0%9F%87%B7%20%E9%9F%A9%E5%9B%BD%20%7C%20KOR%20%232
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNToxMjI0Mg==@115.161.136.145:10099#%F0%9F%87%B0%F0%9F%87%B7%5Bwww.v2nodes.com%5D%20ss-KR-1126...
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@141.164.34.105:19999#%F0%9F%87%B0%F0%9F%87%B7%20%E9%9F%A9%E5%9B%BD%20%7C%20KOR%20%233
 trojan://13ad57a3-0db2-417d-9da3-85c6842c2534@f01.fzvip1.com:27190?allowInsecure=1&sni=www.biliimg.com#%F0%9F%87%B0%F0%9F%87%B7%5Bwww.v2nodes.com%5D%20trojan-KR-...
 vless://21096a6d-88df-49c7-8882-d09e73b4da95@43.155.208.90:443?sni=w.fugui.us&flow=xtls-rprx-vision&fp=firefox&security=tls#%F0%9F%87%B0%F0%9F%87%B7%5Bwww.v2nodes.com%5D%20vless-KR-1...
-vless://2ff1811e-b948-43c4-8f43-2f0f004ced75@107.149.126.52:443?allowInsecure=1&sni=www.17173.com&flow=xtls-rprx-vision-udp443&fp=chrome&security=tls#%F0%9F%87%B0%F0%9F%87%B7%20%E9%9F%A9%E5%9B%BD%7C%40ripaojiedian
-vless://7e68e32f-8015-4f37-9082-70e8b0b58043@43.202.3.34:443?sni=yjmotor.nepler.co&flow=xtls-rprx-vision&fp=chrome&security=tls#%F0%9F%87%B0%F0%9F%87%B7%20%E9%9F%A9%E5%9B%BD%20%7C%20KOR%20%231
-vless://fc1f175c-e90b-436f-8814-f4a742e6fa0e@107.149.126.23:443?allowInsecure=1&sni=www.17173.com&flow=xtls-rprx-vision&fp=chrome&security=tls#%E9%9F%A9%E5%9B%BD%7C%40ripaojiedian
-vless://fc1f175c-e90b-436f-8814-f4a742e6fa0e@107.149.126.23:443?sni=www.17173.com&flow=xtls-rprx-vision&fp=chrome&security=tls#%E9%9F%A9%E5%9B%BD%7C%40ripaojiedian
+vless://27c5483f-17f4-48ae-9a04-def53d88440d@152.69.226.63:25555?type=ws&path=/#%F0%9F%87%B0%F0%9F%87%B7%5Bwww.v2nodes.com%5D%20vless-KR-1...%20%231
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@141.164.34.105:8443?sni=adfstat.yandex.ru&flow=xtls-rprx-vision&fp=random&security=tls#%F0%9F%87%B0%F0%9F%87%B7%20%E9%9F%A9%E5%9B%BD%20%7C%20KOR%20%231
+vless://7e68e32f-8015-4f37-9082-70e8b0b58043@43.203.118.4:443?sni=cod24a.741236.xyz&flow=xtls-rprx-vision&fp=chrome&security=tls#%F0%9F%87%B0%F0%9F%87%B7%20%E9%9F%A9%E5%9B%BD%20%7C%20KOR%20%234
+vless://fc1f175c-e90b-436f-8814-f4a742e6fa0e@107.149.126.53:443?allowInsecure=1&sni=www.17173.com&flow=xtls-rprx-vision&fp=chrome&security=tls#%E9%9F%A9%E5%9B%BD%7C%40ripaojiedian
