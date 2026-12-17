@@ -1,3 +1,1 @@
-vless://05488656-d4bf-4634-8b2e-e4ff5a56c7e2@82.118.22.161:443?sni=www.cloudflare.com&flow=xtls-rprx-vision&fp=safari&security=tls#%F0%9F%87%B5%F0%9F%87%B1%5Bwww.v2nodes.com%5D%20vless-PL-1...%20%232
 vless://9c26c094-b48e-4be7-9c91-f960daace09a@144.31.171.12:443?security=tls#%F0%9F%87%B5%F0%9F%87%B1%5Bwww.v2nodes.com%5D%20vless-PL-1...
-vless://e3a5bf36-5607-4fc7-bd56-a11d335e204b@45.92.143.22:443?sni=95e489t.pl17.hopnode.icu&fp=firefox&security=tls#%F0%9F%87%B5%F0%9F%87%B1%5Bwww.v2nodes.com%5D%20vless-PL-1...%20%231

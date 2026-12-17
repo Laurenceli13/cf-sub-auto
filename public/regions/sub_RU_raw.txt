@@ -1,3 +1,2 @@
 hysteria2://41edb44c8e@103.88.243.142:11592?insecure=1&sni=srv-17e124.21freedom.net#%F0%9F%87%B7%F0%9F%87%BARU_1%7C3.2MB%2Fs
 hysteria2://41edb44c8e@103.88.243.142:11592?insecure=1&sni=srv-17e124.21freedom.net#%F0%9F%87%B7%F0%9F%87%BARU_1%7C3.2MB/s
-vless://70dbe40d-1974-49ab-a293-cf6063298321@80.66.79.158:443?sni=90ac46t.msk1.safetunn.shop&fp=firefox&security=tls#%F0%9F%87%B7%F0%9F%87%BA%5Bwww.v2nodes.com%5D%20vless-RU-1...
