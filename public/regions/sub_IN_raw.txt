@@ -1,2 +1,2 @@
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@155.117.141.16:52014?allowInsecure=1&sni=cloudflare.com&flow=xtls-rprx-vision&fp=random&security=tls#%E5%8D%B0%E5%BA%A6%7C%40ripaojiedian
+vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@155.117.141.16:52014?allowInsecure=1&sni=cloudflare.com&flow=xtls-rprx-vision-udp443&fp=random&security=tls#%F0%9F%87%AE%F0%9F%87%B3%20%E5%8D%B0%E5%BA%A6%7C%40ripaojiedian
 vless://68512eac-cd53-4de3-8d1e-08f6e04af1a9@13.140.56.100:14430?type=ws&host=13.140.56.100&path=/vless#%F0%9F%87%AE%F0%9F%87%B3%5Bwww.v2nodes.com%5D%20vless-IN-1...
