@@ -1,3 +1,1 @@
-vless://c34a41b6-598f-46ac-bea3-8b39a906f922@87.76.154.28:57231?#%F0%9F%87%B9%F0%9F%87%B7TR_1%7C1.2MB/s
-vless://c34a41b6-598f-46ac-bea3-8b39a906f922@87.76.154.28:57231?#%F0%9F%87%B9%F0%9F%87%B7TR_1%7C1.5MB/s
-vless://c34a41b6-598f-46ac-bea3-8b39a906f922@87.76.154.28:57231?security=none&type=tcp&packetEncoding=xudp&encryption=none#%F0%9F%87%B9%F0%9F%87%B7TR_1%7C1.5MB%2Fs
+trojan://2c9c8720-b76c-4249-a4dc-612732d6a469@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#%F0%9F%87%B9%F0%9F%87%B7%20%E5%9C%9F%E8%80%B3%E5%85%B6%20%7C%20TUR%20%231

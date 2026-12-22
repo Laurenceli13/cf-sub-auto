@@ -1,1 +1,1 @@
-vless://32ef06ac-b5ba-4b6a-9fd7-a9b486c657ac@08027.sdwan.digitaldashcloud.com:5457?sni=api.adidas.com&flow=xtls-rprx-vision&fp=chrome&security=tls#%F0%9F%87%A8%F0%9F%87%B3%20CN_231%20%231
+vless://32ef06ac-b5ba-4b6a-9fd7-a9b486c657ac@87191.sdwan.digitaldashcloud.com:50175?sni=api.adidas.com&flow=xtls-rprx-vision&fp=chrome&security=tls#%F0%9F%87%A8%F0%9F%87%B3%20CN_46%20%231

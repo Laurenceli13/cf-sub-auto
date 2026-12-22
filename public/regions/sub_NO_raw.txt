@@ -1,1 +1,1 @@
-vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@82.40.51.7:52014?sni=cloudflare.com&flow=xtls-rprx-vision&fp=random&security=tls#%F0%9F%87%B3%F0%9F%87%B4%20%E6%8C%AA%E5%A8%81%20%7C%20NOR%20%231
+trojan://4e9ba37c-f557-4f30-9603-7be27810b617@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#%F0%9F%87%B3%F0%9F%87%B4%20%E6%8C%AA%E5%A8%81%20%7C%20NOR%20%231
