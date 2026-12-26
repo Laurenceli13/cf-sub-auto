@@ -1,4 +1,3 @@
-hysteria2://21a94b87-449a-4542-8537-af5f97599d5b@hy2.kipfel.dev:33000,33000-39000?insecure=1&sni=hy2.kipfel.dev#%F0%9F%87%AF%F0%9F%87%B5%20%E6%97%A5%E6%9C%AC%20%7C%20JPN
 ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.17.125:5555#%F0%9F%87%AF%F0%9F%87%B5%5Bwww.v2nodes.com%5D%20ss-JP-1625...%20%2315
 ss://YWVzLTI1Ni1nY206MTIzNDU2@47.74.18.249:5555#%F0%9F%87%AF%F0%9F%87%B5%5Bwww.v2nodes.com%5D%20ss-JP-1625...%20%2319
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.209.221.90:5555#%F0%9F%87%AF%F0%9F%87%B5%5Bwww.v2nodes.com%5D%20ss-JP-1625...%20%2321
@@ -22,4 +21,11 @@ ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.151:5555#%F0%9F%87%AF%F0%9F%87%B5%5Bwww.v2
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.154:5555#%F0%9F%87%AF%F0%9F%87%B5%5Bwww.v2nodes.com%5D%20ss-JP-1625...%20%237
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.217:5555#%F0%9F%87%AF%F0%9F%87%B5%5Bwww.v2nodes.com%5D%20ss-JP-1625...%20%2316
 ss://YWVzLTI1Ni1nY206MTIzNDU2@8.216.9.42:5555#%F0%9F%87%AF%F0%9F%87%B5%5Bwww.v2nodes.com%5D%20ss-JP-1625...%20%239
-vless://df11261b-e25e-4dd5-8f41-752e00d53f00@139.162.91.235:443?allowInsecure=1&sni=itunes.apple.com&type=ws&host=itunes.apple.com&path=/wsflow=&fp=chrome&security=tls#%E6%97%A5%E6%9C%AC%7C%40ripaojiedian
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?allowInsecure=0&sni=hk.catxstar.com#JP_speednode_0046
+trojan://ca71cf46-cebd-42f1-8c1f-42f60dac6246@sclass-c2.catcat321.com:20003?allowInsecure=1#JP_speednode_0047
+vless://3bab6a50-6e9e-49b7-b3cb-35a8b698c99e@139.162.91.209:443?allowInsecure=1&sni=itunes.apple.com&type=ws&host=itunes.apple.com&path=/wsfp=chrome&security=tls#%F0%9F%87%AF%F0%9F%87%B5%20%E6%97%A5%E6%9C%AC5%7C%40ripaojiedian
+vless://474562b1-efd0-48db-a751-fb34d034da5f@saas.sin.fan:443?security=tls&type=ws&path=%2F&host=c882303c.fortitude.ccwu.cc&packetEncoding=xudp&sni=c882303c.fortitude.ccwu.cc&fp=chrome#%F0%9F%87%AF%F0%9F%87%B5JP_2%7C4.6MB%2Fs
+vless://73b158d1-ee95-4970-ab37-aa2609612e9f@45.63.127.213:443?sni=itunes.apple.com&type=ws&host=itunes.apple.com&path=/wsflow=&fp=chrome&security=tls#%E6%97%A5%E6%9C%AC%7C%40ripaojiedian
+vless://81f4e114-5a60-41b5-9038-8d742380c84f@172.105.197.24:443?allowInsecure=1&sni=itunes.apple.com&type=ws&host=itunes.apple.com&path=/wsfp=chrome&security=tls#%F0%9F%87%AF%F0%9F%87%B5%20%E6%97%A5%E6%9C%AC4%7C%40ripaojiedian
+vless://bea9bffa-cac4-495a-9e69-ac29a4271b45@172.81.96.29:443?allowInsecure=1&sni=www.17173.com&flow=xtls-rprx-vision-udp443&fp=chrome&security=tls#%F0%9F%87%AF%F0%9F%87%B5%20%E6%97%A5%E6%9C%AC6%7C%40ripaojiedian
+vless://df11261b-e25e-4dd5-8f41-752e00d53f00@139.162.91.235:443?allowInsecure=1&sni=itunes.apple.com&type=ws&host=itunes.apple.com&path=/wsfp=chrome&security=tls#%F0%9F%87%AF%F0%9F%87%B5%20%E6%97%A5%E6%9C%AC%7C%40ripaojiedian

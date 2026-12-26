@@ -7,4 +7,4 @@ ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@93.177.115.99:19999#%F0%9F%87%AA%F0%9F%87%B8%5Bwww.v2nodes.com%5D%20ss-ES-1626...%20%231
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@93.177.115.9:19999#%F0%9F%87%AA%F0%9F%87%B8%5Bwww.v2nodes.com%5D%20ss-ES-1625...%20%233
 trojan://64b75894-2dce-489d-8ccf-bf32eb5c1225@152.175.12.244:55619?allowInsecure=1&sni=www.biliimg.com#%F0%9F%87%AA%F0%9F%87%B8%5Bwww.v2nodes.com%5D%20trojan-ES-...
-vless://a44e64bc-72fb-41e6-97ac-54ab1b97d7b9@157.228.69.149:443?sni=es1.efv.me&fp=chrome&security=tls#%F0%9F%87%AA%F0%9F%87%B8ES_1%7C1.5MB/s
+vless://a44e64bc-72fb-41e6-97ac-54ab1b97d7b9@es1.efv.me:443?sni=es1.efv.me&fp=chrome&security=tls#%F0%9F%87%AA%F0%9F%87%B8%20%E8%A5%BF%E7%8F%AD%E7%89%99%20%7C%20ESP%20%231
