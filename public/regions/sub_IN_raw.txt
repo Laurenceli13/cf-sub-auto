@@ -1,2 +1,1 @@
-vless://0fcaa241-ef61-41a2-89b8-55e8e668ead8@217.217.250.170:443?sni=www.ubuntu.com&flow=xtls-rprx-vision&fp=chrome&security=tls#%F0%9F%87%AE%F0%9F%87%B3%20%E5%8D%B0%E5%BA%A6%20%7C%20IND%20%231
-vless://0fcaa241-ef61-41a2-89b8-55e8e668ead8@217.217.250.170:443?sni=www.ubuntu.com&flow=xtls-rprx-vision-udp443&fp=chrome&security=tls#%F0%9F%87%AE%F0%9F%87%B3%20%E5%8D%B0%E5%BA%A6%20%7C%20IND
+vless://57baed4d-3d0b-450a-b146-593b7de22b72@103.227.210.196:443?sni=www.ubuntu.com&flow=xtls-rprx-vision&fp=chrome&security=tls#%F0%9F%87%AE%F0%9F%87%B3%20%E5%8D%B0%E5%BA%A6%20%7C%20IND%20%231

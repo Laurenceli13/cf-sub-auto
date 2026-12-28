@@ -1,2 +1,2 @@
+vless://45e66283-51ea-4184-8104-bef27b73b989@164.5.225.111:443?sni=6eceedt.tr2.safetunn.shop&flow=xtls-rprx-vision&fp=firefox&security=tls#%F0%9F%87%B9%F0%9F%87%B7%20%E5%9C%9F%E8%80%B3%E5%85%B6%20%7C%20TUR%20%231
 vless://45e66283-51ea-4184-8104-bef27b73b989@6eceedt.tr2.safetunn.shop:443?sni=6eceedt.tr2.safetunn.shop&flow=xtls-rprx-vision&fp=chrome&security=tls#%F0%9F%87%B9%F0%9F%87%B7%5Bwww.v2nodes.com%5D%20vless-TR-1...
-vless://d8dae5bb-3e09-43d4-a04f-da224cb80486@trn14.mobileemdad.top:443?sni=delivery.mp.microsoft.com&flow=xtls-rprx-vision-udp443&fp=chrome&security=tls#%F0%9F%87%B9%F0%9F%87%B7TR_1%7C1.9MB/s
