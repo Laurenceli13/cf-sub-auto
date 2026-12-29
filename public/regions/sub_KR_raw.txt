@@ -1,3 +1,4 @@
-trojan://31591f6d-a620-4d78-80c1-a2c1625f8192@3.38.185.207:443?allowInsecure=1&sni=3.38.185.207#%F0%9F%87%B0%F0%9F%87%B7%20%E9%9F%A9%E5%9B%BD%20%7C%20KOR%20%231
+ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTpOR21aWkQtVkRNcmRwQWthTUwzcHhCZkw=@177.2.185.199:2056#%F0%9F%87%B0%F0%9F%87%B7KR_1%7C1017KB/s
 vless://27c5483f-17f4-48ae-9a04-def53d88440d@152.69.226.63:25555?type=ws&path=/#%F0%9F%87%B0%F0%9F%87%B7%5Bwww.v2nodes.com%5D%20vless-KR-1...
-vless://7e2f2c84-98dc-46a5-a641-83bd90625bd2@89.19.49.175:443?sni=www.ubuntu.com&flow=xtls-rprx-vision&fp=chrome&security=tls#%E9%9F%A9%E5%9B%BD%7C%40ripaojiedian
+vless://7e68e32f-8015-4f37-9082-70e8b0b58043@43.202.57.152:443?sni=awp-viewer.dtsolution.io&flow=xtls-rprx-vision&fp=chrome&security=tls#%F0%9F%87%B0%F0%9F%87%B7%20%E9%9F%A9%E5%9B%BD%20%7C%20KOR%20%231
+vless://E236E279-7C1B-4A20-9AD6-DA0E067D0592@prem-n1.go-cdn.dev:34038?allowInsecure=1&sni=prem.pythoncdn.com&flow=xtls-rprx-vision&fp=chrome&security=tls#%F0%9F%87%B0%F0%9F%87%B7%20%E9%9F%A9%E5%9B%BD%20%7C%20KOR%20%232

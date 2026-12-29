@@ -1,1 +1,2 @@
-vless://3825dcb0-bc7e-4c8a-832e-b6d74c98e219@sowt-analitics.me:443?sni=sowt-analitics.me&alpn=http/1.1&type=ws&host=sowt-analitics.me&path=/gateway/v1/ws/4988a090b20f2c75aede7e1984d20ad9fp=chrome&security=tls#%F0%9F%87%B7%F0%9F%87%BA%20%E4%BF%84%E7%BD%97%E6%96%AF%20%7C%20RUS%20%231
+vless://1e2b9c0c-4f9b-56f5-a062-1c4f2d2aa200@72.56.4.84:443?sni=absolute-disaster.org&flow=xtls-rprx-vision&fp=chrome&security=tls#%F0%9F%87%B7%F0%9F%87%BA%20%E4%BF%84%E7%BD%97%E6%96%AF%20%7C%20RUS%20%231
+vless://E236E279-7C1B-4A20-9AD6-DA0E067D0223@prem-n1.go-cdn.dev:34038?allowInsecure=1&sni=prem.pythoncdn.com&flow=xtls-rprx-vision&fp=chrome&security=tls#%E4%BF%84%E7%BD%97%E6%96%AF%7C%40ripaojiedian
