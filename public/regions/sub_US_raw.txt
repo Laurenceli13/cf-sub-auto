@@ -1,2 +1,1 @@
 vless://0c537c79-8bf2-450b-a713-6cbe938df91c@108.181.14.35:443?allowInsecure=0&sni=www.cloudflare.com&fp=chrome&security=tls#US_speednode_0187
-vless://1fc77a9a-def5-4dd1-8700-d588f630190a@140.174.60.5:443?allowInsecure=0&sni=www.cloudflare.com&fp=chrome&security=tls#US_speednode_0183
