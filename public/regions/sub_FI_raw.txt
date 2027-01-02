@@ -1,2 +1,1 @@
-vless://e14a2bb2-bb30-4054-bb62-1a85b834ab7b@49.13.185.107:6070?#%F0%9F%87%AB%F0%9F%87%AEFI_1%7C2.6MB/s
-vless://f45a9021-3ce4-419b-9c43-c1f1703ee168@f-input-1.kryvento.ir:443?sni=f-output-1.kryvento.ir&alpn=h2%2Chttp/1.1&fp=chrome&security=tls#%F0%9F%87%AB%F0%9F%87%AE%5Bwww.v2nodes.com%5D%20vless-FI-1...%20%231
+vless://3925387f-a3d3-4509-984e-f7afe3adea59@swe4.mlbaz.ir:8880?#%F0%9F%87%AB%F0%9F%87%AEFI_1%7C2.4MB/s
